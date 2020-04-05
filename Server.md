@@ -12,16 +12,28 @@ Implement **/levels/list.json**
 ```javascript
 [
     {
-        "name": "redo", // Root of this level will be "/levels/redo/"
+        "name": "redo",
         "title": "Redo",
         "artists": "Afterglow",
         "difficulty": 20,
-        "cover": "url", // Can be a remote address
-        "bgm": "url", // Can be a remote address
+        "cover": "url",
+        "bgm": "url"
     },
     // More levels
 ]
 ```
+
+#### name
+Name of the level.\
+Root will be at **/levels/\<name\>/**
+
+#### cover
+Cover image of the level.\
+It can be a remote address.
+
+#### bgm
+Background music of the level.\
+It can be a remote address.
 
 Skins
 ---
@@ -30,13 +42,17 @@ Implement **/skins/list.json**
 ```javascript
 [
     {
-        "name": "bandori.1", // Root of this skin will be "/skins/bandori.1/"
+        "name": "bandori.1",
         "title": "Note Type 1",
-        "subtitle": "Bandori", 
+        "subtitle": "Bandori"
     },
     // More skins
 ]
 ```
+
+#### name
+Name of the skin.\
+Root will be at **/skins/\<name\>/**
 
 Effects
 ---
@@ -45,13 +61,17 @@ Implement **/effects/list.json**
 ```javascript
 [
     {
-        "name": "bandori.1", // Root of this skin will be "/effects/bandori.1/"
+        "name": "bandori.1",
         "title": "SE Type 1",
-        "subtitle": "Bandori", 
+        "subtitle": "Bandori"
     },
     // More effects
 ]
 ```
+
+#### name
+Name of the effect.\
+Root will be at **/effects/\<name\>/**
 
 Backgrounds
 ---
@@ -60,10 +80,14 @@ Implement **/backgrounds/list.json**
 ```javascript
 [
     {
-        "name": "scarlet", // Root of this background will be "/backgrounds/scarlet/"
+        "name": "scarlet",
         "title": "Scarlet - Ran Mitake",
-        "subtitle": "Bandori", 
+        "subtitle": "Bandori"
     },
     // More backgrounds
 ]
 ```
+
+#### name
+Name of the background.\
+Root will be at **/backgrounds/\<name\>/**
