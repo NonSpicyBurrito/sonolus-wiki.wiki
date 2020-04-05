@@ -16,8 +16,8 @@ Implement **/levels/list.json**
         "title": "Redo",
         "artists": "Afterglow",
         "difficulty": 20,
-        "cover": "url",
-        "bgm": "url"
+        "cover": "https://bestdori.com/assets/jp/musicjacket/musicjacket90_rip/assets-star-forassetbundle-startapp-musicjacket-musicjacket90-089_redo-jacket.png",
+        "bgm": "https://bestdori.com/assets/jp/sound/bgm089_rip/bgm089.mp3"
     },
     // More levels
 ]
