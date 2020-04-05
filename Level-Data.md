@@ -193,7 +193,7 @@ Scripts are abstractions of entity behaviors.\
 A script is made of callback functions for different events.
 
 Implemented as **scripts** key:
-```
+```javascript
 {
     "entities": [
         {
@@ -219,3 +219,41 @@ Implemented as **scripts** key:
 
 All callbacks are optional.\
 Callback value is the index of entry node in **nodes**.
+
+
+Nodes
+---
+
+Nodes are basic instructions for Sonolus to interpret and execute, similar to assembly.
+
+Implemented as **nodes** key:
+```javascript
+{
+    "nodes": [
+        {
+            "func": "Multiply",
+            "args": [
+                1,
+                1
+            ]
+        },
+        {
+            "value": 4.2
+        },
+        // Other nodes
+    ],
+    // Other level data
+}
+```
+
+A node can represent a function call or a value.
+
+
+#### func
+
+Function name.
+
+
+#### args
+
+Indexes of argument nodes in **nodes**.
