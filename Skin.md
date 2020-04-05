@@ -31,6 +31,7 @@ Implement **skin.json**
         // More sprites
     ]
 }
+```
 
 #### sprite.id
 
