@@ -104,3 +104,83 @@ Implemented as **entities** key:
     // Other level data
 }
 ```
+
+#### archetype
+
+Index of its archetype in **archetypes**.
+
+
+#### data
+
+Optional.
+
+
+Archetypes
+---
+
+Archetypes are abstractions of entities.\
+An archetype has a script that defines its behavior when events happen, and input configurations to control which inputs to receive and how.
+
+Each archetype can have multiple entities derived from it while having different data.
+
+Implemented as **archetypes** key:
+```javascript
+{
+    "archetypes": [
+        {
+            "script": 0,
+            "data": {
+                "index": 0,
+                "values": [
+                    0,
+                    1
+                ]
+            }
+            "input": {
+                "activations": [
+                    "tap"
+                ],
+                "terminations": [
+                    "auto"
+                ]
+            }
+        },
+        // Other archetypes
+    ],
+    // Other level data
+}
+```
+
+#### script
+
+Index of script in **scripts**.
+
+
+#### data
+
+Optional.
+
+
+#### input
+
+Optional.
+
+
+#### input.activations
+
+Allowed activation methods in order.
+
+Possible values:\
+**auto**: activate automatically.\
+**touch**: activate with satisfied touch.\
+**tap**: activate with satisfied tap.
+
+
+#### input.terminations
+
+Allowed termination methods in order.
+
+Possible values:\
+**auto**: terminate automatically.\
+**release**: terminate with satisfied release of occupied touch.\
+**flick**: terminate with satisfied directional movement of occupied touch.
