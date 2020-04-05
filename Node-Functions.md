@@ -1,0 +1,510 @@
+Node Functions
+===
+
+If unspecified, function returns 0.
+
+
+Execute
+---
+
+Execute expressions.
+
+|Argument|Description|
+|---|---|
+|expr...|expressions|
+
+Return result of the last statement.
+
+
+If
+---
+
+|Argument|Description|
+|---|---|
+|cond|condition|
+|true|value if condition is true|
+|false|value if condition is false|
+
+
+Add
+---
+
+|Argument|Description|
+|---|---|
+|expr...|expressions|
+
+
+Subtract
+---
+
+|Argument|Description|
+|---|---|
+|expr...|Expressions|
+
+
+Multiply
+---
+
+|Argument|Description|
+|---|---|
+|expr...|expressions|
+
+
+Divide
+---
+
+|Argument|Description|
+|---|---|
+|expr...|expressions|
+
+
+Mod
+---
+
+|Argument|Description|
+|---|---|
+|expr...|expressions|
+
+
+Power
+---
+
+|Argument|Description|
+|---|---|
+|expr...|Expressions|
+
+
+Log
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+Return natural log of the expression.
+
+
+Equal
+---
+
+|Argument|Description|
+|---|---|
+|a|expression to compare|
+|b|expression to compare|
+
+
+NotEqual
+---
+
+|Argument|Description|
+|---|---|
+|a|expression to compare|
+|b|expression to compare|
+
+
+Greater
+---
+
+|Argument|Description|
+|---|---|
+|a|expression to compare|
+|b|expression to compare|
+
+
+GreaterOr
+---
+
+|Argument|Description|
+|---|---|
+|a|expression to compare|
+|b|expression to compare|
+
+
+Less
+---
+
+|Argument|Description|
+|---|---|
+|a|expression to compare|
+|b|expression to compare|
+
+
+LessOr
+---
+
+|Argument|Description|
+|---|---|
+|a|expression to compare|
+|b|expression to compare|
+
+
+And
+---
+
+|Argument|Description|
+|---|---|
+|expr...|expressions|
+
+
+Or
+---
+
+|Argument|Description|
+|---|---|
+|expr...|expressions|
+
+
+Not
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+Return 0 if true, 1 if false.
+
+
+Min
+---
+
+|Argument|Description|
+|---|---|
+|a|expression to compare|
+|b|expression to compare|
+
+
+Max
+---
+
+|Argument|Description|
+|---|---|
+|a|expression to compare|
+|b|expression to compare|
+
+
+Abs
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Sign
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Ceil
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Floor
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Round
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Frac
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Trunc
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Degree
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Radian
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Sin
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Cos
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Tan
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Sinh
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Cosh
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Tanh
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Arcsin
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Arccos
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Arctan
+---
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
+Arctan2
+---
+
+|Argument|Description|
+|---|---|
+|y|y|
+|x|x|
+
+
+Clamp
+---
+
+|Argument|Description|
+|---|---|
+|x|value|
+|a|minimum|
+|b|maximum|
+
+
+Lerp
+---
+
+|Argument|Description|
+|---|---|
+|a|minimum|
+|b|maximum|
+|x|value|
+
+
+LerpClamped
+---
+
+|Argument|Description|
+|---|---|
+|a|minimum|
+|b|maximum|
+|x|value|
+
+
+Unlerp
+---
+
+|Argument|Description|
+|---|---|
+|a|minimum|
+|b|maximum|
+|x|value|
+
+
+UnlerpClamped
+---
+
+|Argument|Description|
+|---|---|
+|a|minimum|
+|b|maximum|
+|x|value|
+
+
+Remap
+---
+
+|Argument|Description|
+|---|---|
+|a|from minimum|
+|b|from maximum|
+|c|to minimum|
+|d|to maximum|
+|x|value|
+
+
+RemapClamped
+---
+
+(Bugged, do not use)
+
+|Argument|Description|
+|---|---|
+|a|from minimum|
+|b|from maximum|
+|c|to minimum|
+|d|to maximum|
+|x|value|
+
+
+Smoothstep
+---
+
+|Argument|Description|
+|---|---|
+|a|minimum|
+|b|maximum|
+|x|value|
+
+
+Get
+---
+
+|Argument|Description|
+|---|---|
+|id|block identifier|
+|i|index|
+
+
+Set
+---
+
+|Argument|Description|
+|---|---|
+|id|block identifier|
+|i|index|
+|value|value|
+
+
+Draw
+---
+
+|Argument|Description|
+|---|---|
+|id|texture identifier|
+|x1|x1|
+|y1|y1|
+|x2|x4|
+|y2|y4|
+|x3|x4|
+|y3|y4|
+|x3|x4|
+|y3|y4|
+|z|z|
+|a|alpha|
+
+
+Play
+---
+
+|Argument|Description|
+|---|---|
+|id|clip identifier|
+
+
+Spawn
+---
+
+Spawn a script with data injected at index 0.
+
+|Argument|Description|
+|---|---|
+|id|script identifier|
+|data...|entity data|
+
+
+Judge
+---
+
+|Argument|Description|
+|---|---|
+|src|source position|
+|dst|destination position|
+|min1|minimum Perfect distance|
+|max1|maximum Perfect distance|
+|min2|minimum Great distance|
+|max2|maximum Great distance|
+|min3|minimum Good distance|
+|max3|maximum Good distance|
+
+Return 1 if Perfect, 2 if Great, 3 if Good, 0 otherwise.
+
+
+JudgeSimple
+---
+
+For symmetric window cases.
+
+|Argument|Description|
+|---|---|
+|src|source position|
+|dst|destination position|
+|max1|maximum Perfect distance|
+|max2|maximum Great distance|
+|max3|maximum Good distance|
+
+Return 1 if Perfect, 2 if Great, 3 if Good, 0 otherwise.
