@@ -184,3 +184,38 @@ Possible values:\
 **auto**: terminate automatically.\
 **release**: terminate with satisfied release of occupied touch.\
 **flick**: terminate with satisfied directional movement of occupied touch.
+
+
+Scripts
+---
+
+Scripts are abstractions of entity behaviors.\
+A script is made of callback functions for different events.
+
+Implemented as **scripts** key:
+```
+{
+    "entities": [
+        {
+            "shouldSpawn": 0,
+            "initialize": 1,
+            "updateSequential": 2,
+            "canActivateAuto": 3,
+            "canActivateTouch": 4,
+            "canActivateTap": 5,
+            "activate": 6,
+            "canTerminateAuto": 7,
+            "canTerminateRelease": 8,
+            "canTerminateFlick": 9,
+            "terminate": 10,
+            "touch": 11,
+            "updateParallel": 12
+        },
+        // Other entities
+    ],
+    // Other level data
+}
+```
+
+All callbacks are optional.\
+Callback value is the index of entry node in **nodes**.
