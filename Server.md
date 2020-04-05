@@ -5,8 +5,6 @@ A server provides resources for client app to function.
 
 Server must implement: levels, skins, effects, and backgrounds.
 
-You can change which server address Sonolus app connects to.
-
 Levels
 ---
 
