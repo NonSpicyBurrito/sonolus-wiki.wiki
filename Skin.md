@@ -31,3 +31,8 @@ Implement **skin.json**
         // More sprites
     ]
 }
+
+#### sprite.id
+
+Each ID has (not yet implemented) standardized semantic.\
+This allows level scripts to know roughly what graphical elements they are rendering, and allows skins to be shared across multiple levels.
