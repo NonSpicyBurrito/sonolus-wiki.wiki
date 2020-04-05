@@ -3,7 +3,7 @@ Level
 
 A level uses its scripted behavior with skins, effects, and backgrounds to create gameplay experience for players.
 
-Level must implement: options and level data.
+It must implement: options and level data.
 
 
 Options
