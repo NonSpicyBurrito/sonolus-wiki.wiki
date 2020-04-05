@@ -17,7 +17,7 @@ Implement **/levels/list.json**
         "artists": "Afterglow",
         "difficulty": 20,
         "cover": "https://...",
-        "bgm": "https:/..."
+        "bgm": "https://..."
     },
     // More levels
 ]
