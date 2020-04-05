@@ -53,7 +53,7 @@ Input system handles processing incoming user inputs for alive entities.
 System first processes activations.\
 System loops through all alive entities with *Waiting* input state, sequentially, in spawn order.\
 For each entity, system loops through all of its activation methods, sequentially, in spawn order.\
-For each activation method, system tests the corresponding "can" method (eg. **canActivateTap** for **tap** activation). The method passes if its "can" method returns a truthy value or does not exist.\
+For each activation method, system tests the corresponding can method (eg. **canActivateTap** for **tap** activation). The method passes if its can method returns a truthy value or does not exist.\
 If the method passes, its activate condition is tested. If passes, the entity's input state is changed to *Activated* and **activate** is called.
 
 System processes terminations similar to above.
