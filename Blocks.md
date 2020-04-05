@@ -27,6 +27,12 @@ Each block has fixed size.
 |100|?|Temporary Data|
 
 
+Access
+---
+
+During different
+
+
 Level Memory
 ---
 
@@ -114,6 +120,8 @@ Entity Info
 
 Entity Info block contains state information of the entity.
 
+Entity Info block is the same as accessing Entity Info Array block at [entity index * 9]
+
 |Index|Initial Value|Description|
 |---|---|---|
 |0|?|index of the entity in **level.entities**|
@@ -144,6 +152,8 @@ Entity Data block is used as generic data storage.
 
 It is initially set to all 0, then **archetype.data** will be injected, and finally **entity.data** will be injected.\
 In the case of entity spawned by **Spawn** function, only arguments will be injected starting at index 0.
+
+Entity Info block is the same as accessing Entity Data Array block at [entity index * 64]
 
 |Index|Initial Value|Description|
 |---|---|---|
@@ -176,6 +186,7 @@ Temporary Data
 Temporary Data block is used to give extra information during callbacks.
 
 During **touch**:
+|Index|Initial Value|Description|
 |---|---|---|
 |0|0|touch identifier|
 |1|0|touch occupied: 1 = Yes, 0 = No|
