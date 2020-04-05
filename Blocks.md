@@ -30,7 +30,23 @@ Each block has fixed size.
 Access
 ---
 
-During different
+Blocks have different read and write access during callbacks.
+
+Access table (R = Read Access, W = Write Access):
+|Block|shouldSpawn|initialize|updateSequential|can*/activate/terminate|touch|updateParallel|
+|---|---|---|---|---|---|---|
+|LevelMemory|R|R|RW|RW|R|R|
+|LevelData|R|R|R|R|R|R|
+|LevelOption|R|R|R|R|R|R|
+|LevelTransform|R|R|RW|RW|R|R|
+|LevelBackground|R|R|RW|RW|R|R|
+|EntityInfoArray|R|R|R|R|R|R|
+|EntityDataArray|R|R|R|R|R|R|
+|EntityInfo|R|R|R|R|R|R|
+|EntityMemory||RW|RW|RW|RW|RW|
+|EntityData|R|R|R|R|R|R|
+|EntityInput||RW|RW|RW|RW|RW|
+|TemporaryData|||||R||
 
 
 Level Memory
