@@ -21,3 +21,8 @@ Implement **effect.json**
     ]
 }
 ```
+
+#### clip.id
+
+Each ID has (not yet implemented) standardized semantic.\
+This allows level scripts to know roughly what audio elements they are playing, and allows effects to be shared across multiple levels.
