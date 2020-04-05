@@ -24,15 +24,14 @@ Implement **/levels/list.json**
 ```
 
 #### name
-Name of the level.\
 Root will be at **/levels/\<name\>/**
 
 #### cover
-Cover image of the level.\
+Cover image.\
 It can be a remote address.
 
 #### bgm
-Background music of the level.\
+Background music.\
 It can be a remote address.
 
 Skins
@@ -51,7 +50,6 @@ Implement **/skins/list.json**
 ```
 
 #### name
-Name of the skin.\
 Root will be at **/skins/\<name\>/**
 
 Effects
@@ -70,7 +68,6 @@ Implement **/effects/list.json**
 ```
 
 #### name
-Name of the effect.\
 Root will be at **/effects/\<name\>/**
 
 Backgrounds
@@ -89,5 +86,4 @@ Implement **/backgrounds/list.json**
 ```
 
 #### name
-Name of the background.\
 Root will be at **/backgrounds/\<name\>/**
