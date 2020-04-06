@@ -156,6 +156,8 @@ Entity Memory
 
 Entity Memory block is used as generic memory storage.
 
+In the case of entity spawned by **Spawn** function, data provided by function call arguments will be injected at index 0.
+
 |Index|Initial Value|Description|
 |---|---|---|
 |0-63|0|generic memory|
@@ -167,7 +169,7 @@ Entity Data
 Entity Data block is used as generic data storage.
 
 It is initially set to all 0, then **archetype.data** will be injected, and finally **entity.data** will be injected.\
-In the case of entity spawned by **Spawn** function, only arguments will be injected starting at index 0.
+In the case of entity spawned by **Spawn** function, it does not have any data and cannot access this block.
 
 Entity Info block is the same as accessing Entity Data Array block at [entity index * 64]
 
