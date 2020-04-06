@@ -469,12 +469,12 @@ Play
 Spawn
 ---
 
-Spawn a script with data injected at index 0.
+Spawn a script with data injected into Entity Memory block at index 0.
 
 |Argument|Description|
 |---|---|
 |id|script identifier|
-|data...|entity data|
+|data...|data to inject|
 
 
 Judge
