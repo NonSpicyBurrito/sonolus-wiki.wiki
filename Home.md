@@ -13,3 +13,26 @@ With powerful and performant scripting system, you can create any rhythm game en
 Whether it's to replicate an existing game or to create an entirely different engine, you can do it all.
 
 Sonolus is currently under early development stages.
+
+
+Pages:
+---
+
+Get Started:
+* Get Started: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Get-Started
+
+Specification:
+* Server: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Server
+* Level: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Level
+* Level Data: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Level-Data
+* Skin: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Skin
+* Effect: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Effect
+* Background: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Background
+
+Scripting:
+* Update Cycle: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Update-Cycle
+* Graphics: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Graphics
+* Performance: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Performance
+* Node Functions: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Node-Functions
+* Blocks: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Blocks
+* Sonolus Intermediate Language: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Sonolus-Intermediate-Language
