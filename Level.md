@@ -86,5 +86,4 @@ Only for **slider** type.
 Level Data
 ---
 
-See Level Data page.
-https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Level-Data
+See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Level-Data
