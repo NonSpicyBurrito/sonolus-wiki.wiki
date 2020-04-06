@@ -251,7 +251,8 @@ A node can represent a function call or a value.
 
 #### func
 
-Function name.
+Function name.\
+See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Node-Functions
 
 
 #### args
