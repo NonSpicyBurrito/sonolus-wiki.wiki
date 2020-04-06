@@ -12,6 +12,12 @@ This means y = -1 to y = 1 covers the whole screen height, and x = -aspectRatio 
 You can obtain screen aspect ratio from Level Data block.
 
 
+Z Value
+---
+When using **Draw**, z value is used to order rendering order of quads.\
+Z value of a quad must be between 0 and 1000 in order for it to be rendered.
+
+
 Quad
 ---
 
