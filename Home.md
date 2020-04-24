@@ -32,6 +32,8 @@ Specification:
 Scripting:
 * Update Cycle: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Update-Cycle
 * Graphics: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Graphics
+* Audio: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Audio
+* Input: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Input
 * Performance: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Performance
 * Node Functions: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Node-Functions
 * Blocks: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Blocks
