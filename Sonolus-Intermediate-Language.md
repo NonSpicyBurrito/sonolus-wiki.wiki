@@ -60,7 +60,8 @@ Sin(Multiply(Time PI))
 
 #### Script Callback
 
-Aliases with the form of **#n.callback** will be assigned as the entry node of callback for nth script.
+Aliases with the form of **#n.callback@order** will be assigned as the entry node of callback for nth script.
+Order is optional and will default to 0.
 ```
 true:1
 #0.shouldSpawn:true
