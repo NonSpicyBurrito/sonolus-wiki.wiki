@@ -171,11 +171,26 @@ Implemented as **scripts** key:
 {
     "entities": [
         {
-            "shouldSpawn": 0,
-            "initialize": 1,
-            "updateSequential": 2,
-            "touch": 11,
-            "updateParallel": 12
+            "shouldSpawn": {
+                "index": 0,
+                "order": 0
+            },
+            "initialize": {
+                "index": 1,
+                "order": 0
+            },
+            "updateSequential": {
+                "index": 2,
+                "order": 0
+            },
+            "touch": {
+                "index": 3,
+                "order": 0
+            },
+            "updateParallel": {
+                "index": 4,
+                "order": 0
+            }
         },
         // Other entities
     ],
@@ -183,8 +198,17 @@ Implemented as **scripts** key:
 }
 ```
 
-All callbacks are optional.\
-Callback value is the index of entry node in **nodes**.
+All callbacks are optional.
+
+#### index
+
+Index of entry node in **nodes**.
+
+
+#### order
+
+Optional.
+Execution order if callback is executed sequentially, default to 0.
 
 
 Nodes
