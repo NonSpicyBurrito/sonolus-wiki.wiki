@@ -106,5 +106,7 @@ TrueX:Multiply(
 Sample Code
 ---
 
-Source code for Simple Engine with comments is included in release.\
-It serves as a good starting point to learn scripting a rhythm game engine.
+Simple Engine: https://github.com/NonSpicyBurrito/sonolus-demo-engine \
+With comments. It serves as a good starting point to learn scripting a rhythm game engine.
+
+Bandori Engine: https://github.com/NonSpicyBurrito/sonolus-bandori-engine
