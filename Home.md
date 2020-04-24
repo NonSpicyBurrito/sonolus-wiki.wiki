@@ -38,3 +38,6 @@ Scripting:
 * Node Functions: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Node-Functions
 * Blocks: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Blocks
 * Sonolus Intermediate Language: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Sonolus-Intermediate-Language
+
+Others:
+* Change Log: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Change-Log
