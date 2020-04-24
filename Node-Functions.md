@@ -400,8 +400,6 @@ Remap
 RemapClamped
 ---
 
-(Bugged, do not use)
-
 |Argument|Description|
 |---|---|
 |a|from minimum|
@@ -464,6 +462,7 @@ Play
 |Argument|Description|
 |---|---|
 |id|clip identifier|
+|dist|minimum time distance from last play of this clip|
 
 
 Spawn
