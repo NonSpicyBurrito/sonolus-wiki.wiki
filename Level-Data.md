@@ -136,14 +136,7 @@ Implemented as **archetypes** key:
                     1
                 ]
             }
-            "input": {
-                "activations": [
-                    "tap"
-                ],
-                "terminations": [
-                    "auto"
-                ]
-            }
+            "input": true
         },
         // Other archetypes
     ],
@@ -164,26 +157,7 @@ Optional.
 #### input
 
 Optional.
-
-
-#### input.activations
-
-Allowed activation methods in order.
-
-Possible values:\
-**auto**: activate automatically.\
-**touch**: activate with satisfied touch.\
-**tap**: activate with satisfied tap.
-
-
-#### input.terminations
-
-Allowed termination methods in order.
-
-Possible values:\
-**auto**: terminate automatically.\
-**release**: terminate with satisfied release of occupied touch.\
-**flick**: terminate with satisfied directional movement of occupied touch.
+If true, Sonolus will treat entities with this archetype to be a note, and will contribute to scoring.
 
 
 Scripts
@@ -200,14 +174,6 @@ Implemented as **scripts** key:
             "shouldSpawn": 0,
             "initialize": 1,
             "updateSequential": 2,
-            "canActivateAuto": 3,
-            "canActivateTouch": 4,
-            "canActivateTap": 5,
-            "activate": 6,
-            "canTerminateAuto": 7,
-            "canTerminateRelease": 8,
-            "canTerminateFlick": 9,
-            "terminate": 10,
             "touch": 11,
             "updateParallel": 12
         },
