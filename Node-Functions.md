@@ -13,7 +13,7 @@ Execute expressions.
 |---|---|
 |expr...|expressions|
 
-Return result of the last statement.
+Return result of the last expression.
 
 
 If
