@@ -443,7 +443,7 @@ Draw
 
 |Argument|Description|
 |---|---|
-|id|texture identifier|
+|id|sprite identifier|
 |x1|x1|
 |y1|y1|
 |x2|x2|
