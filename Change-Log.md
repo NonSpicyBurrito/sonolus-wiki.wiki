@@ -6,7 +6,7 @@ Change Log
 
 * Fixed **Draw** and **Play** not working in some callbacks.
 * Added interpolation option to skins.
-* Added special #SPEED option to level.
+* Added special **#SPEED** option to level.
 * Added percentage display to final stats.
 * Added **While** function.
 * Added restart.
