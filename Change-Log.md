@@ -1,6 +1,13 @@
 Change Log
 ===
 
+0.3.0.1
+---
+
+* Fixed crashing issue on iOS.
+* Fixed score not resetting on restart.
+
+
 0.3.0.0
 ---
 
