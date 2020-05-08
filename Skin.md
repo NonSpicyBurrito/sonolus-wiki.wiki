@@ -20,6 +20,7 @@ Implement **skin.json**
 {
     "width": 512,
     "height": 512,
+    "interpolation": false,
     "sprites": [
         {
             "id": 0,
@@ -33,7 +34,17 @@ Implement **skin.json**
 }
 ```
 
+#### interpolation
+
+Optional. If true, bilinear interpolation will be used for texture filtering.
+
+When bilinear interpolation is used, necessary measures are required to protect against atlas bleeding.
+
+Wh
+
+
 #### sprite.id
 
-Each ID has (not yet implemented) standardized semantic.\
-This allows level scripts to know roughly what graphical elements they are rendering, and allows skins to be shared across multiple levels.
+Each ID has standardized semantic.\
+This allows level scripts to know roughly what graphical elements they are rendering, and allows skins to be shared across multiple levels.\
+See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Sprites
