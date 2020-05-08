@@ -26,6 +26,17 @@ If
 |false|value if condition is false|
 
 
+While
+---
+
+Repeatedly execute expressions until condition is false.
+
+|Argument|Description|
+|---|---|
+|cond|condition|
+|expr...|expressions|
+
+
 Add
 ---
 
