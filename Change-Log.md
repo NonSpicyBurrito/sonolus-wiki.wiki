@@ -1,6 +1,17 @@
 Change Log
 ===
 
+0.3.0.0
+---
+
+* Fixed **Draw** and **Play** not working in some callbacks.
+* Added interpolation option to skins.
+* Added special speed option to level.
+* Added percentage display to final stats.
+* Added **While** function.
+* Added restart.
+
+
 0.2.0.0
 ---
 
