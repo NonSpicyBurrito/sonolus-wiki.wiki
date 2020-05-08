@@ -40,8 +40,6 @@ Optional. If true, bilinear interpolation will be used for texture filtering.
 
 When bilinear interpolation is used, necessary measures are required to protect against atlas bleeding.
 
-Wh
-
 
 #### sprite.id
 
