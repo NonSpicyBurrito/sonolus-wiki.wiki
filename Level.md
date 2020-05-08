@@ -38,6 +38,7 @@ Common names starts with # and will be (not yet implemented) translated into cli
 
 Special common names will have its effect applied automatically.\
 **#OFFSET**: Add offset (in milliseconds) between game time and background music time.
+**#SPEED**: Change speed of background music.
 
 
 #### scope
