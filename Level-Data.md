@@ -192,7 +192,7 @@ Implemented as **scripts** key:
                 "order": 0
             }
         },
-        // Other entities
+        // Other scripts
     ],
     // Other level data
 }
