@@ -169,7 +169,7 @@ A script is made of callback functions for different events.
 Implemented as **scripts** key:
 ```javascript
 {
-    "entities": [
+    "scripts": [
         {
             "shouldSpawn": {
                 "index": 0,
