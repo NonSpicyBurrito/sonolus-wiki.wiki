@@ -1,7 +1,7 @@
 Blocks
 ===
 
-Blocks are memories nodes can access using **Get** and **Set** function.
+Blocks are memories can be access using **Get** and **Set** function.
 
 
 Identifier and Size
