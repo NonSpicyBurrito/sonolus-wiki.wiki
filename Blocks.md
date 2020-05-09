@@ -108,7 +108,7 @@ Block value is initialized so that background fits to screen height while keepin
 
 |Index|Initial Value|Description|
 |---|---|---|
-|0-15|?|background quad coordinates|
+|0-8|?|background quad coordinates|
 
 
 Entity Info Array
