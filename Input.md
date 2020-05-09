@@ -35,7 +35,7 @@ It's tempting to use touch t to judge when user moves their touch, however the b
 
 
 Input Offset
-===
+---
 
 There is a unavoidable delay between when user physically touches the screen, and when operating system actually receives it.\
 Thus Sonolus offers input offset calibration, and when judging engines should take this offset into account.\
