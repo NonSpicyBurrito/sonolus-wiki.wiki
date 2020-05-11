@@ -139,10 +139,10 @@ See Entity Data block below for layout within each entity.
 |...|?|etc|
 
 
-Entity Share Memory Array
+Entity Shared Memory Array
 ---
 
-Entity Data Array block contains shared memory of entities.
+Entity Shared Memory Array block contains shared memory of entities.
 
 See Entity Shared memory block below for layout within each entity.
 
@@ -210,6 +210,8 @@ Entity Shared Memory
 ---
 
 Entity Shared Memory block is used as generic data storage.
+
+In the case of entity spawned by **Spawn** function, it does not have any shared memory and cannot access this block.
 
 Entity Shared Memory block is the same as accessing Entity Shared Memory Array block at [entity index * 32]
 
