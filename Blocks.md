@@ -209,7 +209,7 @@ When an entity is despawned, value of index 0 will be taken as the final judgmen
 Entity Shared Memory
 ---
 
-Entity Shared Memory block is used as generic data storage.
+Entity Shared Memory block is used as generic memory storage.
 
 In the case of entity spawned by **Spawn** function, it does not have any shared memory and cannot access this block.
 
