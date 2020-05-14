@@ -15,6 +15,12 @@ Whether it's to replicate an existing game or to create an entirely different en
 Sonolus is currently under early development stages.
 
 
+Community
+---
+
+Join our Discord server: https://discord.gg/ysEUZ3D
+
+
 Pages
 ---
 
