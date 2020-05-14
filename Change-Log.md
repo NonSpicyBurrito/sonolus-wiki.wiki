@@ -1,6 +1,14 @@
 Change Log
 ===
 
+0.3.1.0
+---
+
+* Reworked UI.
+* Added caching.
+* Fixed memory leak.
+
+
 0.3.0.1
 ---
 
