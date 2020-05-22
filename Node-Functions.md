@@ -439,6 +439,18 @@ Get
 |i|index|
 
 
+GetShifted
+---
+
+|Argument|Description|
+|---|---|
+|id|block identifier|
+|i|index|
+|d|offset|
+
+Same as **Get(id, i + d)**
+
+
 Set
 ---
 
@@ -447,6 +459,19 @@ Set
 |id|block identifier|
 |i|index|
 |value|value|
+
+
+SetShifted
+---
+
+|Argument|Description|
+|---|---|
+|id|block identifier|
+|i|index|
+|d|offset|
+|value|value|
+
+Same as **Set(id, i + d, value)**
 
 
 Draw
@@ -518,3 +543,17 @@ For symmetric window cases.
 |max3|maximum Good distance|
 
 Return 1 if Perfect, 2 if Great, 3 if Good, 0 otherwise.
+
+
+
+Easing Functions
+---
+
+Support In/Out/InOut of Sine, Quad, Cubic, Quart, Quint, Expo, Circ, Back, and Elastic.\
+Example: **EaseInQuad**
+
+See https://easings.net/ for more information.
+
+|Argument|Description|
+|---|---|
+|x|x|
