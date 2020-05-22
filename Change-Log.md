@@ -1,6 +1,16 @@
 Change Log
 ===
 
+0.3.2.0
+---
+
+* Rewrote game engine core.
+* Fixed **Sign** function.
+* Added **GetShifted** and **SetShifted** function.
+* Added easing functions.
+* Fixed audio buffer underrun on some Android devices.
+
+
 0.3.1.0
 ---
 
