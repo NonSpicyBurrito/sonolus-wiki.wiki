@@ -1,6 +1,16 @@
 Change Log
 ===
 
+0.3.2.1
+---
+
+* Fixed app crashing due to long gameplay.
+* Fixed audio buffer underrun on some iOS devices.
+* Fixed tap sound effect still plays at 0 volume.
+* Added locking screen orientation during gameplay.
+* Added ability to skip rest of the song once level has finished.
+
+
 0.3.2.0
 ---
 
