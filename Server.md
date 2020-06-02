@@ -5,24 +5,36 @@ A server provides resources for client app to function.
 
 Server must implement: levels, skins, effects, and backgrounds.
 
-Pagination is supported. For example, 1st page of levels is provided by **/levels/page.0.json**\
+
+Search and Pagination
+---
+
+Search and pagination of lists are done using query parameters **search** and **page**\
+For example: **/levels/list.json?page=0&search=Redo**
+
 It is recommended to have fewer than 20 entries per page.
+
 
 Levels
 ---
 
-Implement **/levels/page.\<n\>.json**
+Implement **/levels/list.json**
 ```javascript
 {
     "pageCount": 1,
     "list": [
         {
-            "name": "redo",
             "title": "Redo",
             "artists": "Afterglow",
-            "difficulty": 20,
             "cover": "https://...",
-            "bgm": "https://..."
+            "bgm": "https://...",
+            "difficulties": [
+                {
+                    "name": "redo",
+                    "rating": 20
+                },
+                // More difficulties
+            ]
         },
         // More levels
     ]
@@ -43,7 +55,7 @@ It can be a remote address.
 Skins
 ---
 
-Implement **/skins/page.\<n\>.json**
+Implement **/skins/list.json**
 ```javascript
 {
     "pageCount": 1,
@@ -64,7 +76,7 @@ Root will be at **/skins/\<name\>/**
 Effects
 ---
 
-Implement **/effects/page.\<n\>.json**
+Implement **/effects/list.json**
 ```javascript
 {
     "pageCount": 1,
@@ -85,7 +97,7 @@ Root will be at **/effects/\<name\>/**
 Backgrounds
 ---
 
-Implement **/backgrounds/page.\<n\>.json**
+Implement **/backgrounds/list.json**
 ```javascript
 {
     "pageCount": 1,
