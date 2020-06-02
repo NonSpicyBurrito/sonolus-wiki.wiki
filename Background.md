@@ -3,7 +3,13 @@ Background
 
 A background provides background graphical element to levels.
 
-It must implement: image and background data.
+It must implement: thumbnail, image, and background data.
+
+
+Thumbnail
+---
+
+Implement **thumbnail.png**
 
 
 Image
