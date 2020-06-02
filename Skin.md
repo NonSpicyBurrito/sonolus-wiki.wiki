@@ -6,6 +6,12 @@ A skin provides graphic elements to levels.
 It must implement: texture and skin data.
 
 
+Thumbnail
+---
+
+Implement **thumbnail.png**
+
+
 Texture
 ---
 
