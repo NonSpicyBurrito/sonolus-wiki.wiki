@@ -1,6 +1,16 @@
 Change Log
 ===
 
+0.3.3.0
+---
+
+* Reworked UI.
+* Added search.
+* Added song preview.
+* Improved engine performance.
+* Fixed home indicator on iOS.
+
+
 0.3.2.1
 ---
 
