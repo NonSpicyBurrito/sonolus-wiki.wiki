@@ -21,6 +21,12 @@ Community
 Join our Discord server: https://discord.gg/ysEUZ3D for latest development news and information!
 
 
+Patron
+---
+
+Support Sonolus on Patreon: https://www.patreon.com/Sonolus
+
+
 Pages
 ---
 
