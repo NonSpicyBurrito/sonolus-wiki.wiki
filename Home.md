@@ -18,7 +18,7 @@ Sonolus is currently under early development stages.
 Community
 ---
 
-Join our Discord server: https://discord.gg/ysEUZ3D
+Join our Discord server: https://discord.gg/ysEUZ3D for latest development news and information!
 
 
 Pages
