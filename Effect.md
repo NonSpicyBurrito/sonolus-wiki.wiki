@@ -3,7 +3,13 @@ Effect
 
 An effect provides audio elements to levels.
 
-It must implement: effect data and clips
+It must implement: thumbnail, effect data, and clips
+
+
+Thumbnail
+---
+
+Implement **thumbnail.png**
 
 
 Effect Data
