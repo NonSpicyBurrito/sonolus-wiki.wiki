@@ -7,14 +7,17 @@ Get started with developing rhythm game with Sonolus.
 Offical Server
 ---
 
-You can connect **https:\/\/sonolus.com\/\<version\>** for simple playtesting.
-
-More servers:\
+You can connect to the following servers in app to play:\
 **http:\/\/servers.sonolus.com\/\<version\>\/bandori** for official Bandori charts.\
-**http:\/\/servers.sonolus.com\/\<version\>\/bestdori** for Bestdori Community charts.
+**http:\/\/servers.sonolus.com\/\<version\>\/bestdori** for Bestdori Community charts.\
+**http:\/\/servers.sonolus.com\/\<version\>\/llsif** for official LLSIF charts.
 
 
 Set up a Server
 ---
 
-Extract **server.zip** in releases and simply start a http/https web server.
+Extract **server.zip** in releases and start a static http/https web server.
+
+However, search and pagination will not work this way.\
+To make them available, write your own server logic.\
+See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Server for more information
