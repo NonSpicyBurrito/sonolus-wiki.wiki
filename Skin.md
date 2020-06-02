@@ -3,7 +3,7 @@ Skin
 
 A skin provides graphic elements to levels.
 
-It must implement: texture and skin data.
+It must implement: thumbnail, texture, and skin data.
 
 
 Thumbnail
