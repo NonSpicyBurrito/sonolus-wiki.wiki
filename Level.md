@@ -35,7 +35,8 @@ Implement **options.json**
 
 #### name
 
-Common names starts with # and will be (not yet implemented) translated into client language when displayed.
+Standardized option names starts with # and will be translated into client language when displayed.\
+See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Option-Names for more information.
 
 Special common names will have its effect applied automatically.\
 **#OFFSET**: Add offset (in milliseconds) between game time and background music time.
