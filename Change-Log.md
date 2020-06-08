@@ -1,6 +1,18 @@
 Change Log
 ===
 
+0.3.4
+---
+
+* Added level author.
+* Added localization.
+* Added **standard** specification to level options.
+* Added **PlayScheduled** function.
+* Improved download caching.
+* Fixed list loading logic.
+* Fixed effect title and subtitle display.
+
+
 0.3.3.0
 ---
 
