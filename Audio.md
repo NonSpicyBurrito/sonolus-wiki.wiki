@@ -20,5 +20,8 @@ It is commonly used for playing a reactionary effect clip (such as tap SFX)
 
 **PlayScheduled** function is used for scheduling and playing effect clips in a precise time in future.\
 It will play precisely at the time specified with guaranteed matching timeline as BGM.\
-Schedule at least 0.1 seconds in advance to ensure Sonolus has enough time to prepare and schedule it.\
 It is commonly used for playing an effect clip at a known future time (such as in auto play mode)
+
+Schedule at least 0.1 seconds in advance to ensure Sonolus has enough time to prepare and schedule it.\
+**PlayScheduled** function automatically account for audio offset and level offset, to always sync up with BGM timeline.\
+To circumvent this behavior, you can obtain both offsets from their respective blocks and shift time argument accordingly.
