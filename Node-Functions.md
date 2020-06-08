@@ -495,9 +495,25 @@ Draw
 Play
 ---
 
+Play an effect clip with low latency.\
+See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Audio for more information.
+
 |Argument|Description|
 |---|---|
 |id|clip identifier|
+|dist|minimum time distance from last play of this clip|
+
+
+PlayScheduled
+---
+
+Play an effect clip precisely at a scheduled time in the future.\
+See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Audio for more information.
+
+|Argument|Description|
+|---|---|
+|id|clip identifier|
+|t|time|
 |dist|minimum time distance from last play of this clip|
 
 
