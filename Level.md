@@ -14,6 +14,7 @@ Implement **options.json**
 [
     {
         "name": "#NOTE_SPEED",
+        "standard": false,
         "scope": "Bandori",
         "type": "slider",
         "def": 5,
@@ -39,6 +40,14 @@ Common names starts with # and will be (not yet implemented) translated into cli
 Special common names will have its effect applied automatically.\
 **#OFFSET**: Add offset (in milliseconds) between game time and background music time.
 **#SPEED**: Change speed of background music.
+
+
+#### standard
+
+Whether this option is considered as a standard option.
+
+A standard option, when changed to other than default value, will significantly alter the level's gameplay and is considered not the intended way to play this level.\
+When a standard option is changed to other than default value, it will be stated in the end result screen.
 
 
 #### scope
