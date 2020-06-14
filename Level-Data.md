@@ -6,75 +6,59 @@ Level Data is implemented in **level.json** of each level.
 It contains: configuration, entities, archetypes, scripts, and nodes.
 
 
-Configuration
+Buckets
 ---
 
-Configurations for various UI elements during level gameplay.
+Optional.
 
-Implemented as **configuration** key:
+A bucket represents a type of note and its judgment windows.\
+Each note can be assigned to a bucket using Level Input block.\
+At the result screen, judgment charts for buckets will be automatically generated.
+
+Implemented as **buckets** key:
 ```javascript
 {
-    "configuration": {
-        "menu": {
-            "position": {
-                "anchor": {
-                    "x": 1,
-                    "y": 1
-                },
-                "pivot": {
-                    "x": 1,
-                    "y": 1
-                }
-            }
-        },
-        "score": {
-            "position": {
-                "anchor": {
+    "buckets": [
+        {
+            "sprites": [
+                {
+                    "id": 1006,
                     "x": 0,
-                    "y": 1
-                },
-                "pivot": {
-                    "x": 0,
-                    "y": 1
+                    "y": 0,
+                    "w": 2,
+                    "h": 2,
+                    "rotation": -90
                 }
-            },
-            "text": {
-                "horizontal": "left",
-                "vertical": "top"
-            }
+            ],
+            "windows": [
+                {
+                    "min": -50,
+                    "max": 50
+                },
+                {
+                    "min": -100,
+                    "max": 100
+                },
+                {
+                    "min": -150,
+                    "max": 150
+                }
+            ]
         },
-        "combo": {
-            "position": {
-                "anchor": {
-                    "x": 0.9,
-                    "y": 0.5
-                },
-                "pivot": {
-                    "x": 0.5,
-                    "y": 0.5
-                }
-            }
-        },
-        "judgement": {
-            "position": {
-                "anchor": {
-                    "x": 0.5,
-                    "y": 0.25
-                },
-                "pivot": {
-                    "x": 0.5,
-                    "y": 0
-                }
-            },
-            "text": {
-                "horizontal": "center",
-                "vertical": "bottom"
-            }
-        }
-    },
+        // Other buckets
+    ],
     // Other level data
 }
 ```
+
+#### sprites
+
+Sprites to represent this bucket.
+
+
+#### windows
+
+Judgment windows of this bucket, in order of Perfect, Great, and Good.
 
 
 Entities
