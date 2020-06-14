@@ -56,7 +56,7 @@ Access table (R = Read Access, W = Write Access):
 |Temporary Memory||||RW||
 |Temporary Data||||R||
 
-* Level UI block is only writable in first frame.
+\* Level UI block is only writable in first frame.
 
 
 Level Memory
