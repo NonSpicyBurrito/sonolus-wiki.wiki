@@ -23,5 +23,5 @@ It will play precisely at the time specified with guaranteed matching timeline a
 It is commonly used for playing an effect clip at a known future time (such as in auto play mode)
 
 Schedule at least 0.5 seconds in advance to ensure Sonolus has enough time to prepare and schedule it.\
-**PlayScheduled** function automatically account for audio offset and level offset, to always sync up with BGM timeline.\
-To circumvent this behavior, you can obtain both offsets from their respective blocks and shift time argument accordingly.
+**PlayScheduled** function automatically account for audio offset, to always sync up with BGM timeline.\
+To circumvent this behavior, you can obtain audio offset from Level Data block and shift time argument accordingly.
