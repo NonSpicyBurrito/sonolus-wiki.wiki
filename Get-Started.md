@@ -10,7 +10,8 @@ Offical Server
 You can connect to the following servers in app to play:\
 **http:\/\/servers.sonolus.com\/\<version\>\/bandori** for official Bandori charts.\
 **http:\/\/servers.sonolus.com\/\<version\>\/bestdori** for Bestdori Community charts.\
-**http:\/\/servers.sonolus.com\/\<version\>\/llsif** for official LLSIF charts.
+**http:\/\/servers.sonolus.com\/\<version\>\/llsif** for official LLSIF charts.\
+**http:\/\/servers.sonolus.com\/\<version\>\/llpractice** for official LLPractice charts.
 
 
 Set up a Server
