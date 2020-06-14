@@ -44,6 +44,7 @@ Access table (R = Read Access, W = Write Access):
 |Level Option|R|R|R|R|R|
 |Level Transform|R|R|RW|RW|R|
 |Level Background|R|R|RW|RW|R|
+|Level UI|R|R|RW*|RW*|R|
 |Entity Info Array|R|R|R|R|R|
 |Entity Data Array|R|R|R|R|R|
 |Entity Shared Memory Array|R|R|RW|RW|R|
@@ -54,6 +55,8 @@ Access table (R = Read Access, W = Write Access):
 |Entity Shared Memory|R|R|RW|RW|R|
 |Temporary Memory||||RW||
 |Temporary Data||||R||
+
+* Level UI block is only writable in first frame.
 
 
 Level Memory
