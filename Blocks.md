@@ -18,13 +18,14 @@ Each block has fixed size.
 |2|1 * length of **level.options**|Level Option|
 |3|16|Level Transform|
 |4|8|Level Background|
+|5|66|Level UI|
 |10|3 * length of **level.entities**|Entity Info Array|
 |11|32 * length of **level.entities**|Entity Data Array|
 |12|32 * length of **level.entities**|Entity Shared Memory Array|
 |20|3|Entity Info|
 |21|64|Entity Memory|
 |22|32|Entity Data|
-|23|1|Entity Input|
+|23|3|Entity Input|
 |24|32|Entity Shared Memory|
 |100|?|Temporary Memory|
 |101|?|Temporary Data|
@@ -109,6 +110,40 @@ Block value is initialized so that background fits to screen height while keepin
 |Index|Initial Value|Description|
 |---|---|---|
 |0-7|?|background quad coordinates|
+
+
+Level UI
+---
+
+Level UI block contains layout information of gameplay UI elements.
+
+At the end of first frame of the gameplay, gameplay UI elements will be configured based on Level UI block values.
+Afterwards, Level UI block will be frozen and no longer writable.
+
+|Index|Initial Value|Description|
+|---|---|---|
+|0-10|0|layout information of menu UI|
+|11-21|0|layout information of judgment UI|
+|22-32|0|layout information of combo value UI|
+|33-43|0|layout information of combo text UI|
+|44-54|0|layout information of score bar UI|
+|55-65|0|layout information of score value UI|
+
+For each UI:
+
+|Index|Initial Value|Description|
+|---|---|---|
+|UI index + 0|0|anchor x|
+|UI index + 1|0|anchor y|
+|UI index + 2|0|pivot x|
+|UI index + 3|0|pivot y|
+|UI index + 4|0|width|
+|UI index + 5|0|height|
+|UI index + 6|0|rotation|
+|UI index + 7|0|alpha|
+|UI index + 8|0|horizontal align: -1 = left, 0 = center, 1 = right|
+|UI index + 9|0|vertical align: -1 = bottom, 0 = middle, 1 = top|
+|UI index + 10|0|background|
 
 
 Entity Info Array
@@ -199,11 +234,14 @@ Entity Input
 
 Entity Input block is used to give parameters to Input system.
 
-When an entity is despawned, value of index 0 will be taken as the final judgment of the entity and be processed by Scoring system.
+When an entity is despawned, value of index 0 will be taken as the final judgment of the entity and be processed by Scoring system.\
+Value of index 1 and 2 will be processed by Charting system and included in final judgment charts.
 
 |Index|Initial Value|Description|
 |---|---|---|
 |0|0|judgment of the entity: 0 = Miss, 1 = Perfect, 2 = Great, 3 = Good|
+|1|0|assigned bucket of the entity: 0 = none, 1 = first bucket, etc|
+|2|0|bucket value of the entity|
 
 
 Entity Shared Memory
