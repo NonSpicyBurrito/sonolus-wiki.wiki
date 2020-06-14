@@ -39,7 +39,6 @@ Standardized option names starts with # and will be translated into client langu
 See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Option-Names for more information.
 
 Special common names will have its effect applied automatically.\
-**#OFFSET**: Add offset (in milliseconds) between game time and background music time.\
 **#SPEED**: Change speed of background music.
 
 
