@@ -43,6 +43,7 @@ Specification:
 
 Scripting:
 * Update Cycle: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Update-Cycle
+* Gameplay UI: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Gameplay-UI
 * Graphics: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Graphics
 * Audio: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Audio
 * Input: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Input
