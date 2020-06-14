@@ -52,3 +52,4 @@ The following sprites must be included in a skin:
 |40100|vertical|lane|
 |41000|horizontal|judgment line|
 |41001||note slot|
+|42000|both|stage cover|
