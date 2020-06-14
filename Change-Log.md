@@ -1,6 +1,20 @@
 Change Log
 ===
 
+0.3.5
+---
+
+* Added scriptable UI.
+* Added score bar UI.
+* Added FC and AP color to combo text.
+* Added performance and judgment charts.
+* Added safe area protection.
+* Added update check.
+* Added automatic settings popup when playing for the first time.
+* Removed automatic offset using **#OFFSET** level option.
+* Fixed language list items not being destroyed properly.
+
+
 0.3.4
 ---
 
