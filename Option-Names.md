@@ -19,10 +19,28 @@ Consider always use standardized option names, and suggest new ones if they are 
 |#AUTO|Auto Play|
 |#MIRROR|Mirror Level|
 |#EFFECT|SFX|
+|#UI|UI Visibility|
+|#UI_SIZE|UI Size|
+|#UI_ALPHA|UI Transparency|
+|#UI_MENU|Menu UI Visibility|
+|#UI_MENU_SIZE|Menu UI Size|
+|#UI_MENU_ALPHA|Menu UI Transparency|
+|#UI_JUDGMENT|Judgment UI Visibility|
+|#UI_JUDGMENT_SIZE|Judgment UI Size|
+|#UI_JUDGMENT_ALPHA|Judgment UI Transparency|
+|#UI_COMBO|Combo UI Visibility|
+|#UI_COMBO_SIZE|Combo UI Size|
+|#UI_COMBO_ALPHA|Combo UI Transparency|
+|#UI_SCORE|Score UI Visibility|
+|#UI_SCORE_SIZE|Score UI Size|
+|#UI_SCORE_ALPHA|Score UI Transparency|
 |#STAGE|Stage Visibility|
 |#STAGE_SIZE|Stage Size|
 |#STAGE_ALPHA|Stage Transparency|
 |#STAGE_TILT|Stage Tilt|
+|#STAGE_COVER_HORIZONTAL|Horizontal Stage Cover|
+|#STAGE_COVER_VERTICAL|Vertical Stage Cover|
+|#STAGE_COVER_ALPHA|Stage Cover Transparency|
 |#STAGE_ASPECTRATIO_LOCK|Lock Stage Aspect Ratio|
 |#STAGE_EFFECT|Stage Effect|
 |#STAGE_EFFECT_SIZE|Stage Effect Size|
@@ -33,6 +51,12 @@ Consider always use standardized option names, and suggest new ones if they are 
 |#LANE_EFFECT|Lane Effect|
 |#LANE_EFFECT_SIZE|Lane Effect Size|
 |#LANE_EFFECT_ALPHA|Lane Effect Transparency|
+|#JUDGELINE|Judgment Line Visibility|
+|#JUDGELINE_SIZE|Judgment Line Size|
+|#JUDGELINE_ALPHA|Judgment Line Transparency|
+|#JUDGELINE_EFFECT|Judgment Line Effect|
+|#JUDGELINE_EFFECT_SIZE|Judgment Line Effect Size|
+|#JUDGELINE_EFFECT_ALPHA|Judgment Line Effect Transparency|
 |#SLOT|Slot Visibility|
 |#SLOT_SIZE|Slot Size|
 |#SLOT_ALPHA|Slot Transparency|
