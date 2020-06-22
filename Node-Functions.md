@@ -26,6 +26,50 @@ If
 |false|value if condition is false|
 
 
+Switch
+---
+
+|Argument|Description|
+|---|---|
+|cond|condition|
+|case_1|case 1 value|
+|expr_1|expression if cond equals to case_1|
+|...|more cases|
+
+
+SwitchWithDefault
+---
+
+|Argument|Description|
+|---|---|
+|cond|condition|
+|case_1|case 1 value|
+|expr_1|expression if cond equals to case_1|
+|...|more cases|
+|expr_def|expression for default case|
+
+
+SwitchInteger
+---
+
+|Argument|Description|
+|---|---|
+|cond|condition|
+|expr_1|expression if cond equals to 1|
+|...|more cases|
+
+
+SwitchIntegerWithDefault
+---
+
+|Argument|Description|
+|---|---|
+|cond|condition|
+|expr_1|expression if cond equals to 1|
+|...|more cases|
+|expr_def|expression for default case|
+
+
 While
 ---
 
