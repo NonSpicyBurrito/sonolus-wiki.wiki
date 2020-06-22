@@ -1,6 +1,19 @@
 Change Log
 ===
 
+0.3.6
+---
+
+* Added **Switch** and related functions.
+* Added **fit** to backgrounds.
+* Improved gameplay UI graphics.
+* Moved search and refresh buttons to center.
+* Moved first time settings popup to after title screen.
+* Fixed performance issue on some Android devices.
+* Fixed memory leak when browsing levels.
+* Fixed various UI issues.
+
+
 0.3.5
 ---
 
