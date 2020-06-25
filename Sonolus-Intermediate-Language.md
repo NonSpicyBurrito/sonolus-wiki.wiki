@@ -110,4 +110,5 @@ Simple Engine: https://github.com/NonSpicyBurrito/sonolus-demo-engine \
 With comments. It serves as a good starting point to learn scripting a rhythm game engine.
 
 Bandori Engine: https://github.com/NonSpicyBurrito/sonolus-bandori-engine \
-LLSIF Engine: https://github.com/NonSpicyBurrito/sonolus-llsif-engine
+LLSIF Engine: https://github.com/NonSpicyBurrito/sonolus-llsif-engine \
+22/7 Engine: https://github.com/NonSpicyBurrito/sonolus-nanaon-engine
