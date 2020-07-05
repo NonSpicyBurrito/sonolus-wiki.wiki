@@ -225,7 +225,7 @@ Entity Data block is used as generic data storage.
 It is initially set to all 0, then **archetype.data** will be injected, and finally **entity.data** will be injected.\
 In the case of entity spawned by **Spawn** function, it does not have any data and cannot access this block.
 
-Entity Info block is the same as accessing Entity Data Array block at [entity index * 32]
+Entity Data block is the same as accessing Entity Data Array block at [entity index * 32]
 
 |Index|Initial Value|Description|
 |---|---|---|
