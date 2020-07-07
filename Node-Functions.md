@@ -474,6 +474,28 @@ Smoothstep
 |x|value|
 
 
+Random
+---
+
+|Argument|Description|
+|---|---|
+|min|minimum|
+|max|maximum|
+
+Return a random number between minimum (inclusive) and maximum (inclusive).
+
+
+RandomInteger
+---
+
+|Argument|Description|
+|---|---|
+|min|minimum|
+|max|maximum|
+
+Return a random integer between minimum (inclusive) and maximum (exclusive).
+
+
 Get
 ---
 
