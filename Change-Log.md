@@ -4,7 +4,7 @@ Change Log
 0.3.7
 ---
 
-* Added *Random* and *RandomInteger* functions
+* Added **Random** and **RandomInteger** functions
 * Fixed various UI issues.
 
 
