@@ -1,7 +1,8 @@
 Sonolus
 ===
 
-Welcome to the Sonolus wiki!
+Welcome to the Sonolus wiki!\
+https://sonolus.com
 
 
 About Sonolus
