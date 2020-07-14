@@ -631,7 +631,7 @@ Return 1 if Perfect, 2 if Great, 3 if Good, 0 otherwise.
 Easing Functions
 ---
 
-Support In/Out/InOut of Sine, Quad, Cubic, Quart, Quint, Expo, Circ, Back, and Elastic.\
+Support In/Out/InOut/OutIn of Sine, Quad, Cubic, Quart, Quint, Expo, Circ, Back, and Elastic.\
 Example: **EaseInQuad**
 
 See https://easings.net/ for more information.
