@@ -14,7 +14,8 @@ Consider always use standardized option names, and suggest new ones if they are 
 
 |name|English Name|
 |---|---|
-|#OFFSET|Level Offset|
+|#OFFSET_AUDIO|Level Audio Offset|
+|#OFFSET_INPUT|Level Input Offset|
 |#SPEED|Level Speed|
 |#AUTO|Auto Play|
 |#MIRROR|Mirror Level|
