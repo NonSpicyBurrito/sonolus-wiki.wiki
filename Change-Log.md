@@ -1,6 +1,15 @@
 Change Log
 ===
 
+0.3.8
+---
+
+* Updated logo and icon.
+* Added preventing device going to sleep during gameplay.
+* Added OutIn variations of easing functions.
+* Added backup API server support.
+
+
 0.3.7
 ---
 
