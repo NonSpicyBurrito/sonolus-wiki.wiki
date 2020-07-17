@@ -24,10 +24,13 @@ Join our community for latest development news and information!
 Discord: https://discord.gg/ysEUZ3D \
 QQ: 1126890062 https://jq.qq.com/?_wv=1027&k=3iNyJgRv
 
-Patron
+Support
 ---
 
-Support Sonolus on Patreon: https://www.patreon.com/Sonolus
+If you enjoy Sonolus, please consider support us to alleviate the financial pressure.
+
+Patreon: https://www.patreon.com/Sonolus \
+爱发电: https://afdian.net/@Sonolus
 
 
 Pages
