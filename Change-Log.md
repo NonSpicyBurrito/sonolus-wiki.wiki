@@ -1,6 +1,14 @@
 Change Log
 ===
 
+0.4.0
+---
+
+* Performance improvement with multithreading and Burst.
+* Fixed error when effect doesn't have clips.
+* Fixed various UI issues.
+
+
 0.3.8
 ---
 
