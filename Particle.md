@@ -18,7 +18,7 @@ Texture
 Implement **texture.png**
 
 
-Skin Data
+Particle Data
 ---
 
 Implement **particle.json**
