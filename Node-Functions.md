@@ -594,6 +594,50 @@ Spawn a script with data injected into Entity Memory block at index 0.
 |data...|data to inject|
 
 
+SpawnParticleEffect
+---
+
+|Argument|Description|
+|---|---|
+|id|particle effect identifier|
+|x1|x1|
+|y1|y1|
+|x2|x2|
+|y2|y2|
+|x3|x3|
+|y3|y3|
+|x4|x4|
+|y4|y4|
+|t|duration|
+|loop|whether to loop the particle effect or not|
+
+Return a unique identifier of the spawned particle effect, which can be used to move and destroy it.
+
+
+MoveParticleEffect
+---
+
+|Argument|Description|
+|---|---|
+|id|spawned particle effect identifier|
+|x1|x1|
+|y1|y1|
+|x2|x2|
+|y2|y2|
+|x3|x3|
+|y3|y3|
+|x4|x4|
+|y4|y4|
+
+
+DestroyParticleEffect
+---
+
+|Argument|Description|
+|---|---|
+|id|spawned particle effect identifier|
+
+
 Judge
 ---
 
