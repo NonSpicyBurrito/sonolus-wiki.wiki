@@ -3,7 +3,7 @@ Server
 
 A server provides resources for client app to function.
 
-Server must implement: levels, skins, effects, and backgrounds.
+Server must implement: levels, skins, effects, backgrounds, and particles.
 
 
 Search and Pagination
@@ -52,6 +52,7 @@ It can be a remote address.
 Background music.\
 It can be a remote address.
 
+
 Skins
 ---
 
@@ -72,6 +73,7 @@ Implement **/skins/list.json**
 
 #### name
 Root will be at **/skins/\<name\>/**
+
 
 Effects
 ---
@@ -94,6 +96,7 @@ Implement **/effects/list.json**
 #### name
 Root will be at **/effects/\<name\>/**
 
+
 Backgrounds
 ---
 
@@ -114,3 +117,25 @@ Implement **/backgrounds/list.json**
 
 #### name
 Root will be at **/backgrounds/\<name\>/**
+
+
+Particles
+---
+
+Implement **/particles/list.json**
+```javascript
+{
+    "pageCount": 1,
+    "list": [
+        {
+            "name": "bandori.1",
+            "title": "Effect Type 1",
+            "subtitle": "Bandori"
+        },
+        // More particles
+    ]
+}
+```
+
+#### name
+Root will be at **/particles/\<name\>/**
