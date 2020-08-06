@@ -1,6 +1,15 @@
 Change Log
 ===
 
+0.4.1
+---
+
+* Added particle system.
+* Added backup API server.
+* Fixed inconsistent input processing.
+* Fixed too many characters crashing input fields.
+
+
 0.4.0
 ---
 
