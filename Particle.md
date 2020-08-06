@@ -148,3 +148,37 @@ Each group has its own set of random variables for **transformation expressions*
 #### effect.group.particle.\<property\>.ease
 
 Easing type.
+
+
+Transformation Expression
+---
+
+Transformation expression takes in a set of input values, and outputs a single value.
+
+For example:
+```javascript
+{
+    "c": -1,
+    "r1": 2
+}
+```
+It is the same as mathematical expression ``c * -1 + r1 * 2``, and can be computed given value of ``c`` and ``r1``.
+
+The following inputs are available:
+|input|value|
+|---|---|
+|c|constant, equals to 1|
+|x1|x1|
+|y1|y1|
+|x2|x2|
+|y2|y2|
+|x3|x3|
+|y3|y3|
+|x4|x4|
+|y4|y4|
+|r1|random number in range (0, 1]|
+|sinr1|sin of r1|
+|cosr1|cos of r1|
+|r2|random number in range (0, 1]|
+|...|...|
+|cosr4|cos of r4|
