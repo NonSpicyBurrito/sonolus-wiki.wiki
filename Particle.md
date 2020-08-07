@@ -147,7 +147,7 @@ Each group has its own set of random variables for **transformation expressions*
 
 #### effect.group.particle.\<property\>.ease
 
-Easing type.
+Easing type for this property.
 
 
 Transformation Expression
@@ -176,9 +176,9 @@ The following inputs are available:
 |y3|y3|
 |x4|x4|
 |y4|y4|
-|r1|random number in range (0, 1]|
+|r1|random number in range [0, 1)|
 |sinr1|sin of r1|
 |cosr1|cos of r1|
-|r2|random number in range (0, 1]|
+|r2|random number in range [0, 1)|
 |...|...|
 |cosr4|cos of r4|
