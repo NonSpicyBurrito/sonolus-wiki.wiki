@@ -1,6 +1,16 @@
 Change Log
 ===
 
+0.4.2
+---
+
+* Added graphics quality option.
+* Added safe area protection for notched devices and option to disable it.
+* Added CPU based particle system and option to disable it.
+* Improved particle system performance.
+* Fixed particle effect occasional flickering.
+
+
 0.4.1
 ---
 
