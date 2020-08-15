@@ -7,7 +7,7 @@ Change Log
 * Added graphics quality option.
 * Added safe area protection for notched devices and option to disable it.
 * Added CPU based particle system and option to disable it.
-* Improved particle system performance.
+* Improved particle system performance by changing particle rendering to affine transformation.
 * Fixed particle effect occasional flickering.
 
 
