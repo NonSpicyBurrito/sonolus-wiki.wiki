@@ -177,10 +177,10 @@ The following inputs are available:
 |x4|x4*|
 |y4|y4*|
 |r1|random number in range [0, 1)|
-|sinr1|sin of r1|
-|cosr1|cos of r1|
+|sinr1|sin of ``2 * PI * r1``|
+|cosr1|cos of ``2 * PI * r1``|
 |r2|random number in range [0, 1)|
 |...|...|
-|cosr4|cos of r4|
+|cosr4|cos of ``2 * PI * r4``|
 
 * Only available in transform.
