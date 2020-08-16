@@ -168,17 +168,19 @@ The following inputs are available:
 |input|value|
 |---|---|
 |c|constant, equals to 1|
-|x1|x1|
-|y1|y1|
-|x2|x2|
-|y2|y2|
-|x3|x3|
-|y3|y3|
-|x4|x4|
-|y4|y4|
+|x1|x1*|
+|y1|y1*|
+|x2|x2*|
+|y2|y2*|
+|x3|x3*|
+|y3|y3*|
+|x4|x4*|
+|y4|y4*|
 |r1|random number in range [0, 1)|
 |sinr1|sin of r1|
 |cosr1|cos of r1|
 |r2|random number in range [0, 1)|
 |...|...|
 |cosr4|cos of r4|
+
+* Only available in transform.
