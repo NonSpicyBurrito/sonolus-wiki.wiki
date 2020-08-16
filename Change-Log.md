@@ -1,6 +1,13 @@
 Change Log
 ===
 
+0.4.3
+---
+
+* Added preserve bgm pitch and option.
+* Fixed touch input starting position and starting velocity.
+
+
 0.4.2
 ---
 
