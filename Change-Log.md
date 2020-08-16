@@ -5,6 +5,7 @@ Change Log
 ---
 
 * Added preserve bgm pitch and option.
+* Added graphics quality to Level Data block.
 * Fixed touch input starting position and starting velocity.
 
 
