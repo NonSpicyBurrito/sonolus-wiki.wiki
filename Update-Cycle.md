@@ -70,7 +70,7 @@ Despawning System
 Despawning system handles despawning of entities.
 
 
-Render and Audio Systems
+Render, Audio, and Particle Systems
 ---
 
-Render and audio systems handles all of **Draw** and **Play** function call during the cycle.
+Render, audio, and particle systems handles all of **Draw**, **Play**, **SpawnParticleEffect**, **MoveParticleEffect**, **DestroyParticleEffect** function calls during the cycle.
