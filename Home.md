@@ -48,6 +48,7 @@ Specification:
 * Background: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Background
 
 Scripting:
+* Preparation System: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Preparation-System
 * Update Cycle: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Update-Cycle
 * Gameplay UI: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Gameplay-UI
 * Graphics: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Graphics
