@@ -14,7 +14,7 @@ Each block has fixed size.
 |Identifier|Size|Block|
 |---|---|---|
 |0|256|Level Memory|
-|1|32|Level Data|
+|1|256|Level Data|
 |2|1 * length of **level.options**|Level Option|
 |3|16|Level Transform|
 |4|8|Level Background|
@@ -37,26 +37,28 @@ Access
 Blocks have different read and write access during callbacks.
 
 Access table (R = Read Access, W = Write Access):
-|Block|shouldSpawn|initialize|updateSequential|touch|updateParallel|
-|---|---|---|---|---|---|
-|Level Memory|R|R|RW|RW|R|
-|Level Data|R|R|R|R|R|
-|Level Option|R|R|R|R|R|
-|Level Transform|R|R|RW|RW|R|
-|Level Background|R|R|RW|RW|R|
-|Level UI|R|R|RW*|RW*|R|
-|Entity Info Array|R|R|R|R|R|
-|Entity Data Array|R|R|R|R|R|
-|Entity Shared Memory Array|R|R|RW|RW|R|
-|Entity Info|R|R|R|R|R|
-|Entity Memory||RW|RW|RW|RW|
-|Entity Data|R|R|R|R|R|
-|Entity Input||RW|RW|RW|RW|
-|Entity Shared Memory|R|R|RW|RW|R|
-|Temporary Memory||||RW||
-|Temporary Data||||R||
+|Block|preprocess|spawnOrder|shouldSpawn|initialize|updateSequential|touch|updateParallel|
+|---|---|---|---|---|---|---|---|
+|Level Memory|RW|RW|R|R|RW|RW|R|
+|Level Data|RW|RW|R|R|R|R|R|
+|Level Option|RW|RW|R|R|R|R|R|
+|Level Transform|RW|RW|R|R|RW|RW|R|
+|Level Background|RW|RW|R|R|RW|RW|R|
+|Level UI|RW|RW|R|R|R|R|R|
+|Entity Info Array|R|R|R|R|R|R|R|
+|Entity Data Array|RW|RW|R|R|R|R|R|
+|Entity Shared Memory Array|RW|RW|R|R|RW|RW|R|
+|Entity Info|R|R|R|R|R|R|R|
+|Entity Memory||||RW|RW|RW|RW|
+|Entity Data|RW|RW|R|R|R|R|R|
+|Entity Input||||RW|RW|RW|RW|
+|Entity Shared Memory|RW|RW|R|R|RW|RW|R|
+|Temporary Memory||||||RW||
+|Temporary Data||||||R||
 
-\* Level UI block is only writable in first frame.
+In preparation system:
+* Level Transform and Level Background are not yet set up.
+* Level Memory, Level Transform, Level Background, and Entity Shared Memory Array while all have RW access, the content will be reset on each level start.
 
 
 Level Memory
