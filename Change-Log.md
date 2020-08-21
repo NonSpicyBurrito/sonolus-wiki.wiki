@@ -1,6 +1,14 @@
 Change Log
 ===
 
+0.4.4
+---
+
+* Added preparation system.
+* Fixed touch input vw.
+* Fixed **MoveParticleEffect** not working in CPU particle system.
+
+
 0.4.3
 ---
 
