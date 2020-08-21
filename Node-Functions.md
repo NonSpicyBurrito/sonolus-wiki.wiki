@@ -16,6 +16,17 @@ Execute expressions.
 Return result of the last expression.
 
 
+Execute0
+---
+
+Execute expression and return 0.\
+This is intended to only be used by optimization system.
+
+|Argument|Description|
+|---|---|
+|expr|expression|
+
+
 If
 ---
 
