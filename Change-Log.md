@@ -1,6 +1,12 @@
 Change Log
 ===
 
+0.4.4 (1)
+---
+
+* Fixed **shouldSpawn** using incorrect entity index.
+
+
 0.4.4
 ---
 
