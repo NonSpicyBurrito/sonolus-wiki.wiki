@@ -123,8 +123,7 @@ Level UI
 
 Level UI block contains layout information of gameplay UI elements.
 
-At the end of first frame of the gameplay, gameplay UI elements will be configured based on Level UI block values.
-Afterwards, Level UI block will be frozen and no longer writable.
+At level start, gameplay UI elements will be configured based on Level UI block values.
 
 |Index|Initial Value|Description|
 |---|---|---|
