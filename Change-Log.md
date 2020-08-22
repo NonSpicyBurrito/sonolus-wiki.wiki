@@ -1,6 +1,12 @@
 Change Log
 ===
 
+0.4.4 (2)
+---
+
+* Fixed **DestroyParticleEffect** not working in the same frame as the particle being spawned.
+
+
 0.4.4 (1)
 ---
 
