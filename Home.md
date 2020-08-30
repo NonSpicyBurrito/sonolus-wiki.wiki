@@ -46,6 +46,7 @@ Specification:
 * Skin: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Skin
 * Effect: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Effect
 * Background: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Background
+* Particle: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Particle
 
 Scripting:
 * Preparation System: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Preparation-System
