@@ -28,7 +28,7 @@ When texturing background quad, perspective interpolation is used to create 3D d
 When texturing quad by **Draw** function, bilinear interpolation is used to preserve 2D proportions.
 
 
-Curved Sprite
+Curved Quad
 ---
 
 **DrawCurvedL**, **DrawCurvedR**, **DrawCurvedLR**, **DrawCurvedB**, **DrawCurvedT**, and **DrawCurvedBT** are used for drawing a quad with one or two edges curved.\
