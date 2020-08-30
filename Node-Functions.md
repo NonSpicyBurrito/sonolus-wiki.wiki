@@ -569,6 +569,136 @@ Draw
 |a|alpha|
 
 
+DrawCurvedL
+---
+
+|Argument|Description|
+|---|---|
+|id|sprite identifier|
+|x1|x1|
+|y1|y1|
+|x2|x2|
+|y2|y2|
+|x3|x3|
+|y3|y3|
+|x4|x4|
+|y4|y4|
+|z|z|
+|a|alpha|
+|n|number of segments|
+|cxL|cxL|
+|cyL|cyL|
+
+
+DrawCurvedR
+---
+
+|Argument|Description|
+|---|---|
+|id|sprite identifier|
+|x1|x1|
+|y1|y1|
+|x2|x2|
+|y2|y2|
+|x3|x3|
+|y3|y3|
+|x4|x4|
+|y4|y4|
+|z|z|
+|a|alpha|
+|n|number of segments|
+|cxR|cxR|
+|cyR|cyR|
+
+
+DrawCurvedLR
+---
+
+|Argument|Description|
+|---|---|
+|id|sprite identifier|
+|x1|x1|
+|y1|y1|
+|x2|x2|
+|y2|y2|
+|x3|x3|
+|y3|y3|
+|x4|x4|
+|y4|y4|
+|z|z|
+|a|alpha|
+|n|number of segments|
+|cxL|cxL|
+|cyL|cyL|
+|cxR|cxR|
+|cyR|cyR|
+
+
+DrawCurvedB
+---
+
+|Argument|Description|
+|---|---|
+|id|sprite identifier|
+|x1|x1|
+|y1|y1|
+|x2|x2|
+|y2|y2|
+|x3|x3|
+|y3|y3|
+|x4|x4|
+|y4|y4|
+|z|z|
+|a|alpha|
+|n|number of segments|
+|cxB|cxB|
+|cyB|cyB|
+
+
+DrawCurvedT
+---
+
+|Argument|Description|
+|---|---|
+|id|sprite identifier|
+|x1|x1|
+|y1|y1|
+|x2|x2|
+|y2|y2|
+|x3|x3|
+|y3|y3|
+|x4|x4|
+|y4|y4|
+|z|z|
+|a|alpha|
+|n|number of segments|
+|cxT|cxT|
+|cyT|cyT|
+
+
+DrawCurvedBT
+---
+
+|Argument|Description|
+|---|---|
+|id|sprite identifier|
+|x1|x1|
+|y1|y1|
+|x2|x2|
+|y2|y2|
+|x3|x3|
+|y3|y3|
+|x4|x4|
+|y4|y4|
+|z|z|
+|a|alpha|
+|n|number of segments|
+|cxB|cxB|
+|cyB|cyB|
+|cxT|cxT|
+|cyT|cyT|
+
+
 Play
 ---
 
