@@ -26,3 +26,14 @@ Four points in the order of lower left, upper left, upper right, lower right, ar
 
 When texturing background quad, perspective interpolation is used to create 3D depth perception.\
 When texturing quad by **Draw** function, bilinear interpolation is used to preserve 2D proportions.
+
+
+Curved Sprite
+---
+
+**DrawCurvedL**, **DrawCurvedR**, **DrawCurvedLR**, **DrawCurvedB**, **DrawCurvedT**, and **DrawCurvedBT** are used for drawing a quad with one or two edges curved.\
+Edges are curved using 3 points as control points for a quadratic bezier curve, quad then is rendered as multiple continuous segments.
+
+Higher the segment count, smoother the edge will be while also more expensive to compute and draw.\
+It is recommended to use the lowest segment count possible to improve performance.\
+Level Data block provides user's current graphics quality settings, and segment count can be adjusted according to it to further improve performance on low end devices.
