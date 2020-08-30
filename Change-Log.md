@@ -1,6 +1,16 @@
 Change Log
 ===
 
+0.4.5
+---
+
+* Added **DrawCurvedL**, **DrawCurvedR**, **DrawCurvedLR**, **DrawCurvedB**, **DrawCurvedT**, and **DrawCurvedBT**.
+* Added pause menu with control and snapshot.
+* Changed to use GPU particle system by default.
+* Disabled "Preserve BGM pitch" mixer when audio is a natural speed.
+* Fixed particle effect flickering.
+
+
 0.4.4 (2)
 ---
 
