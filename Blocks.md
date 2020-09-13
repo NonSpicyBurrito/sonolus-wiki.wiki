@@ -172,6 +172,21 @@ For each bucket:
 
 |Index|Initial Value|Description|
 |---|---|---|
+|0|0|minimum Perfect window
+|1|0|maximum Perfect window
+|2|0|minimum Great window
+|3|0|maximum Great window
+|4|0|minimum Good window
+|5|0|maximum Good window
+
+
+Level Score
+---
+
+Level Score block contains configuration for score system.
+
+|Index|Initial Value|Description|
+|---|---|---|
 |0|0|Perfect score multiplier|
 |1|0|Great score multiplier|
 |2|0|Good score multiplier|
@@ -184,18 +199,6 @@ For each bucket:
 |9|0|consecutive Good score multiplier|
 |10|0|consecutive Good score step|
 |11|0|consecutive Good score cap|
-
-
-Level Score
----
-
-Level Score block contains configuration for score system.
-
-|Index|Initial Value|Description|
-|---|---|---|
-|0-5|0|information of first bucket|
-|6-11|0|information of second bucket|
-|...|0|etc|
 
 
 Entity Info Array
