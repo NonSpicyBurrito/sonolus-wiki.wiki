@@ -29,20 +29,6 @@ Implemented as **buckets** key:
                     "h": 2,
                     "rotation": -90
                 }
-            ],
-            "windows": [
-                {
-                    "min": -50,
-                    "max": 50
-                },
-                {
-                    "min": -100,
-                    "max": 100
-                },
-                {
-                    "min": -150,
-                    "max": 150
-                }
             ]
         },
         // Other buckets
