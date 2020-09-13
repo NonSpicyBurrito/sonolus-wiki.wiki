@@ -18,7 +18,10 @@ Each block has fixed size.
 |2|1 * length of **level.options**|Level Option|
 |3|16|Level Transform|
 |4|8|Level Background|
-|5|66|Level UI|
+|5|88|Level UI|
+|6|6 * length of **level.buckets**|Level Bucket|
+|7|12|Level Score|
+|8|6|Level Life|
 |10|3 * length of **level.entities**|Entity Info Array|
 |11|32 * length of **level.entities**|Entity Data Array|
 |12|32 * length of **level.entities**|Entity Shared Memory Array|
@@ -27,6 +30,7 @@ Each block has fixed size.
 |22|32|Entity Data|
 |23|3|Entity Input|
 |24|32|Entity Shared Memory|
+|30|4 * length of **level.archetype**|Archetype Life|
 |100|?|Temporary Memory|
 |101|?|Temporary Data|
 
