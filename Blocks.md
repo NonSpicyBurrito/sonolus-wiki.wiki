@@ -172,12 +172,12 @@ For each bucket:
 
 |Index|Initial Value|Description|
 |---|---|---|
-|0|0|minimum Perfect window
-|1|0|maximum Perfect window
-|2|0|minimum Great window
-|3|0|maximum Great window
-|4|0|minimum Good window
-|5|0|maximum Good window
+|0|0|minimum Perfect window|
+|1|0|maximum Perfect window|
+|2|0|minimum Great window|
+|3|0|maximum Great window|
+|4|0|minimum Good window|
+|5|0|maximum Good window|
 
 
 Level Score
@@ -326,6 +326,27 @@ Entity Shared Memory block is the same as accessing Entity Shared Memory Array b
 |Index|Initial Value|Description|
 |---|---|---|
 |0-31|0|generic memory|
+
+
+Archetype Life
+---
+
+Archetype Life block contains configuration of each archetype for life system.
+
+|Index|Initial Value|Description|
+|---|---|---|
+|0-3|0|configuration of first archetype|
+|4-7|0|configuration of second archetype|
+|...|0|etc|
+
+For each archetype:
+
+|Index|Initial Value|Description|
+|---|---|---|
+|0|0|Perfect life increment|
+|1|0|Great life increment|
+|2|0|Good life increment|
+|3|0|Miss life increment|
 
 
 Temporary Memory
