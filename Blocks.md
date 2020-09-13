@@ -137,6 +137,8 @@ At level start, gameplay UI elements will be configured based on Level UI block 
 |33-43|0|layout information of combo text UI|
 |44-54|0|layout information of score bar UI|
 |55-65|0|layout information of score value UI|
+|66-76|0|layout information of life bar UI|
+|77-87|0|layout information of life value UI|
 
 For each UI:
 
