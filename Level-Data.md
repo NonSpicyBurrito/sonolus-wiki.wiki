@@ -42,11 +42,6 @@ Implemented as **buckets** key:
 Sprites to represent this bucket.
 
 
-#### windows
-
-Judgment windows of this bucket, in order of Perfect, Great, and Good.
-
-
 Entities
 ---
 
