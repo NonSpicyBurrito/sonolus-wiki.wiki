@@ -157,6 +157,29 @@ For each UI:
 |UI index + 10|0|background|
 
 
+Level Bucket
+---
+
+Level Bucket block contains information of buckets.
+
+|Index|Initial Value|Description|
+|---|---|---|
+|0-5|0|information of first bucket|
+|6-11|0|information of second bucket|
+|...|0|etc|
+
+For each bucket:
+
+|Index|Initial Value|Description|
+|---|---|---|
+|0|0|minimum Perfect window|
+|1|0|maximum Perfect window|
+|2|0|minimum Great window|
+|3|0|maximum Great window|
+|4|0|minimum Good window|
+|5|0|maximum Good window|
+
+
 Entity Info Array
 ---
 
