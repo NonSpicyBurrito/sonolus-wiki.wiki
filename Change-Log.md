@@ -1,6 +1,16 @@
 Change Log
 ===
 
+0.4.6
+---
+
+* Added life system.
+* Added score and life system customization using **Level Score**, **Level Life**, and **Archetype Life** blocks.
+* Added Fail/Pass/Full Combo/All Perfect animation in result screen.
+* Moved bucket windows to **Level Bucket** block.
+* Normalized maximum score to 1,000,000.
+
+
 0.4.5
 ---
 
