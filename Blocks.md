@@ -49,6 +49,9 @@ Access table (R = Read Access, W = Write Access):
 |Level Transform|RW|RW|R|R|RW|RW|R|
 |Level Background|RW|RW|R|R|RW|RW|R|
 |Level UI|RW|RW|R|R|R|R|R|
+|Level Bucket|RW|RW|R|R|R|R|R|
+|Level Score|RW|RW|R|R|R|R|R|
+|Level Life|RW|RW|R|R|R|R|R|
 |Entity Info Array|R|R|R|R|R|R|R|
 |Entity Data Array|RW|RW|R|R|R|R|R|
 |Entity Shared Memory Array|RW|RW|R|R|RW|RW|R|
@@ -57,6 +60,7 @@ Access table (R = Read Access, W = Write Access):
 |Entity Data|RW|RW|R|R|R|R|R|
 |Entity Input||||RW|RW|RW|RW|
 |Entity Shared Memory|RW|RW|R|R|RW|RW|R|
+|Archetype Life|RW|RW|R|R|R|R|R|
 |Temporary Memory||||||RW||
 |Temporary Data||||||R||
 
