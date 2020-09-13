@@ -201,6 +201,21 @@ Level Score block contains configuration for score system.
 |11|0|consecutive Good score cap|
 
 
+Level Life
+---
+
+Level Life block contains configuration for life system.
+
+|Index|Initial Value|Description|
+|---|---|---|
+|0|0|consecutive Perfect life increment|
+|1|0|consecutive Perfect life step|
+|2|0|consecutive Great life increment|
+|3|0|consecutive Great life step|
+|4|0|consecutive Good life increment|
+|5|0|consecutive Good life step|
+
+
 Entity Info Array
 ---
 
