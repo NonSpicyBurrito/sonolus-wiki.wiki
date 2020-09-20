@@ -24,3 +24,5 @@ You can increase up to 400% of the recommended size without losing text quality.
 |combo text|0.5|0.25|
 |score bar|at least 4 times height|0.15|
 |score value|at least 4 times height|0.15|
+|life bar|at least 3 times height|0.15|
+|life value|at least 3 times height|0.15|
