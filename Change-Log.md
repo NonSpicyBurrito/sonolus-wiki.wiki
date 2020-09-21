@@ -1,6 +1,15 @@
 Change Log
 ===
 
+0.4.7
+---
+
+* Added debug mode in Settings which enables debug tools in pause menu.
+* Added **IsDebug**, **DebugPause**, and **DebugLog** functions.
+* Fixed incorrect default values in Settings.
+* Fixed score precision issue.
+
+
 0.4.6
 ---
 
