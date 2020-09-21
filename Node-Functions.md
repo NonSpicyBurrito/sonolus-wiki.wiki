@@ -824,3 +824,33 @@ See https://easings.net/ for more information.
 |Argument|Description|
 |---|---|
 |x|x|
+
+
+IsDebug
+---
+
+Check if debug mode is enabled.
+
+|Argument|Description|
+|---|---|
+
+Return 1 if true, 0 if false.
+
+
+DebugPause
+---
+
+Trigger a pause.
+
+|Argument|Description|
+|---|---|
+
+
+DebugLog
+---
+
+Log a value.
+
+|Argument|Description|
+|---|---|
+|value|value to log|
