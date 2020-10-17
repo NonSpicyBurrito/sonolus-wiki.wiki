@@ -1,6 +1,14 @@
 Change Log
 ===
 
+0.4.8
+---
+
+* Added tutorial.
+* Fixed inconsistent rendering order using CPU particle system.
+* Fixed UI rotation not resetting.
+
+
 0.4.7
 ---
 
