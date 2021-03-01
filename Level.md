@@ -1,99 +1,50 @@
 Level
 ===
 
-A level uses its scripted behavior with skins, effects, and backgrounds to create gameplay experience for players.
+A level provides a list of entities and powered by scripted behavior in engine, with skin, effect, background and particle, to create gameplay experience for players.
 
-It must implement: options and level data.
+It must implement: cover, bgm, and data.
 
 
-Options
+Cover
 ---
 
-Implement **options.json**
+Implement image resource of type **LevelCover**
+
+
+BGM
+---
+Implement audio resource of type **LevelCover**
+
+
+Data
+---
+
+Implement JSON resource of type **LevelData**
 ```javascript
-[
-    {
-        "name": "#NOTE_SPEED",
-        "standard": false,
-        "scope": "Bandori",
-        "type": "slider",
-        "def": 5,
-        "min": 1,
-        "max": 11,
-        "step": 0.1,
-        "display": "number"
-    },
-    {
-        "name": "#STAGE_TILT",
-        "scope": "Bandori",
-        "type": "toggle",
-        "def": 1
-    },
-    // More options
-]
+{
+    "entities": [
+        {
+            "archetype": 0
+            "data": {
+                "index": 0,
+                "values": [
+                    3.8394736842105264,
+                    -2
+                ]
+            }
+        },
+        // Other entities
+    ],
+    // Other level data
+}
 ```
 
-#### name
+#### archetype
 
-Standardized option names starts with # and will be translated into client language when displayed.\
-See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Option-Names for more information.
-
-Special common names will have its effect applied automatically.\
-**#SPEED**: Change speed of background music.
+Index of its archetype in **archetypes**.
 
 
-#### standard
+#### data
 
-Whether this option is considered as a standard option.
-
-A standard option, when changed to other than default value, will significantly alter the level's gameplay and is considered not the intended way to play this level.\
-When a standard option is changed to other than default value, it will be stated in the end result screen.
-
-
-#### scope
-
-Option values are automatically saved and shared between all levels.\
-When a saved value matching the scope and name exists, it will be recalled.
-
-Without specifying a scope, option values will be saved only for this level.
-
-
-#### type
-
-Can be **slider** or **toggle**.\
-Corresponding UI will be displayed.
-
-
-#### def
-
-Default value.
-
-
-#### min
-
-Minimum value.\
-Only for **slider** type.
-
-
-#### max
-
-Maximum value.\
-Only for **slider** type.
-
-
-#### step
-
-Value step.\
-Only for **slider** type.
-
-
-#### display
-
-Can be **number** or **percentage**.\
-Only for **slider** type.
-
-
-Level Data
----
-
-See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Level-Data
+Optional.
