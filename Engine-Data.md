@@ -3,7 +3,7 @@ Engine Data
 
 Engine Data is implemented as JSON resource of type **EngineData**.
 
-It contains: configuration, entities, archetypes, scripts, and nodes.
+It contains: entities, archetypes, scripts, and nodes.
 
 
 Buckets
