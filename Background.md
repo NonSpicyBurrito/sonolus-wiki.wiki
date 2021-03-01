@@ -18,7 +18,7 @@ Image
 Implement image resource of type **BackgroundImage**
 
 
-Background Data
+Data
 ---
 
 Implement JSON resource of type **BackgroundData**
