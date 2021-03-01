@@ -1,7 +1,7 @@
-Level Data
+Engine Data
 ===
 
-Level Data is implemented in **level.json** of each level.
+Engine Data is implemented as JSON resource of type **EngineData**.
 
 It contains: configuration, entities, archetypes, scripts, and nodes.
 
