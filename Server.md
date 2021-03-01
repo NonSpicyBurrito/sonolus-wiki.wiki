@@ -72,32 +72,33 @@ Implement **/levels/\<name\>**
 ```
 
 
-Skins
+Skin List
 ---
 
-Implement **/skins/list.json**
+Implement **/skins/list**
 ```javascript
 {
     "pageCount": 1,
     "list": [
         {
-            "name": "bandori.1",
-            "title": "Note Type 1",
-            "subtitle": "Bandori"
+            "name": "classic",
+            "title": "Classic",
+            "subtitle": "Sonolus",
+            "author": "Sonolus",
+            "thumbnail": SRL,
+            "data": SRL,
+            "texture": SRL
         },
         // More skins
     ]
 }
 ```
 
-#### name
-Root will be at **/skins/\<name\>/**
-
 
 Effects
 ---
 
-Implement **/effects/list.json**
+Implement **/effects/list**
 ```javascript
 {
     "pageCount": 1,
@@ -105,56 +106,85 @@ Implement **/effects/list.json**
         {
             "name": "bandori.1",
             "title": "SE Type 1",
-            "subtitle": "Bandori"
+            "subtitle": "BanG Dream! Girls Band Party!",
+            "author": "Sonolus",
+            "thumbnail": SRL,
+            "data": SRL
         },
         // More effects
     ]
 }
 ```
 
-#### name
-Root will be at **/effects/\<name\>/**
-
 
 Backgrounds
 ---
 
-Implement **/backgrounds/list.json**
+Implement **/backgrounds/list**
 ```javascript
 {
     "pageCount": 1,
     "list": [
         {
-            "name": "scarlet",
-            "title": "Scarlet - Ran Mitake",
-            "subtitle": "Bandori"
+            "name": "darkblue",
+            "title": "Dark Blue",
+            "subtitle": "Sonolus",
+            "author": "Sonolus",
+            "thumbnail": SRL,
+            "data": SRL,
+            "image": SRL
         },
         // More backgrounds
     ]
 }
 ```
 
-#### name
-Root will be at **/backgrounds/\<name\>/**
-
 
 Particles
 ---
 
-Implement **/particles/list.json**
+Implement **/particles/list**
 ```javascript
 {
     "pageCount": 1,
     "list": [
         {
-            "name": "bandori.1",
-            "title": "Effect Type 1",
-            "subtitle": "Bandori"
+            "name": "classic",
+            "title": "Classic",
+            "subtitle": "Sonolus",
+            "author": "Sonolus",
+            "thumbnail": SRL,
+            "data": SRL,
+            "texture": SRL
         },
         // More particles
     ]
 }
 ```
 
-#### name
-Root will be at **/particles/\<name\>/**
+
+Engines
+---
+
+Implement **/skins/list**
+```javascript
+{
+    "pageCount": 1,
+    "list": [
+        {
+            "name": "bandori.classic",
+            "title": "Bandori",
+            "subtitle": "BanG Dream! Girls Band Party!",
+            "author": "Sonolus",
+            "thumbnail": SRL,
+            "data": SRL,
+            "configuration": SRL,
+            "skin": skinInfo, // See Skin List section
+            "background": backgroundInfo, // See Background List section
+            "effect": effectInfo, // See Effect List section
+            "particle": particleInfo // See Particle List section
+        },
+        // More engines
+    ]
+}
+```
