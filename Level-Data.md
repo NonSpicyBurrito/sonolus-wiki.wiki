@@ -42,44 +42,6 @@ Implemented as **buckets** key:
 Sprites to represent this bucket.
 
 
-Entities
----
-
-Entities are the fundamental objects in a level.\
-An entity can execute some logic each frame, and in turn achieve tasks such as rendering graphics, playing audios, accepting player inputs, etc.
-
-Each entity is derived from an archetype.
-
-Implemented as **entities** key:
-```javascript
-{
-    "entities": [
-        {
-            "archetype": 0
-            "data": {
-                "index": 0,
-                "values": [
-                    3.8394736842105264,
-                    -2
-                ]
-            }
-        },
-        // Other entities
-    ],
-    // Other level data
-}
-```
-
-#### archetype
-
-Index of its archetype in **archetypes**.
-
-
-#### data
-
-Optional.
-
-
 Archetypes
 ---
 
