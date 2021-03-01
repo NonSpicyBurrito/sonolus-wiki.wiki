@@ -25,7 +25,7 @@ SRL
 {
     "type": "LevelCover",
     "hash": "...",
-    "url": "..."
+    "url": "https://..."
 }
 ```
 At least one of ``hash`` and ``url`` needs to be provided, and recommend both where possible.\
