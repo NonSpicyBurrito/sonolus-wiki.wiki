@@ -13,6 +13,8 @@ For example a level's cover image, an engine's configuration, a skin's texture, 
 Each resource has a type (for example "LevelCover") and a hash. Type together with hash uniquely identifies a resource.\
 Hash is calculated using SHA1 on the resource file.
 
+JSON resources are stored with GZip compression and Sonolus will decompress it.
+
 
 SRL
 ---
