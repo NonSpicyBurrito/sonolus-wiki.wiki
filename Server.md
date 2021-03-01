@@ -55,6 +55,10 @@ Implement ``/levels/list``
 }
 ```
 
+#### use*.useDefault
+
+If true (recommended), default resource specified by the engine will be used.
+
 
 Level Details
 ---
@@ -95,28 +99,6 @@ Implement **/skins/list**
 ```
 
 
-Effects
----
-
-Implement **/effects/list**
-```javascript
-{
-    "pageCount": 1,
-    "list": [
-        {
-            "name": "bandori.1",
-            "title": "SE Type 1",
-            "subtitle": "BanG Dream! Girls Band Party!",
-            "author": "Sonolus",
-            "thumbnail": SRL,
-            "data": SRL
-        },
-        // More effects
-    ]
-}
-```
-
-
 Backgrounds
 ---
 
@@ -135,6 +117,28 @@ Implement **/backgrounds/list**
             "image": SRL
         },
         // More backgrounds
+    ]
+}
+```
+
+
+Effects
+---
+
+Implement **/effects/list**
+```javascript
+{
+    "pageCount": 1,
+    "list": [
+        {
+            "name": "bandori.1",
+            "title": "SE Type 1",
+            "subtitle": "BanG Dream! Girls Band Party!",
+            "author": "Sonolus",
+            "thumbnail": SRL,
+            "data": SRL
+        },
+        // More effects
     ]
 }
 ```
