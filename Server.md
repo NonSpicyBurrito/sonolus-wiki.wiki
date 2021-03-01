@@ -15,6 +15,40 @@ For example: ``/levels/list?localization=en&page=0&search=Redo``
 It is recommended to localize your content depending on client localization, and have fewer than 20 entries per page.
 
 
+Info
+---
+
+Implement ``/info``
+```javascript
+{
+    "levels": [
+        level, // See Level List section
+        // More levels
+    ],
+    "skins": [
+        skin, // See Skin List section
+        // More skins
+    ],
+    "backgrounds": [
+        background, // See Background List section
+        // More backgrounds
+    ],
+    "effects": [
+        effect, // See Effect List section
+        // More effects
+    ],
+    "particles": [
+        particle, // See Particle List section
+        // More particles
+    ],
+    "engines": [
+        engine, // See Engine List section
+        // More engines
+    ],
+}
+```
+
+
 Level List
 ---
 
