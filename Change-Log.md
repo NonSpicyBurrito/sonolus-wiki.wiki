@@ -1,6 +1,17 @@
 Change Log
 ===
 
+0.5.0
+---
+
+* Complete Rewrote.
+
+Known issues:
+- Missing cache and repository control.
+- Missing skin, background, effect, particle, and engine info page.
+- Missing graph details page.
+
+
 0.4.8
 ---
 
