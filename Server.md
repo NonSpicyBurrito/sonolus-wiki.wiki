@@ -1,42 +1,56 @@
 Server
 ===
 
-A server provides resources for client app to function.
+A server provides endpoints and resources for Sonolus to function.
 
-Server must implement: levels, skins, effects, backgrounds, and particles.
+Server must implement: info, level list, level info, skin list, background list, effect list, particle list, and engine list.
 
 
-Search and Pagination
+Localization, Search, and Pagination
 ---
 
-Search and pagination of lists are done using query parameters **search** and **page**\
-For example: **/levels/list.json?page=0&search=Redo**
+Localization, search and pagination are provided (when applicable) using query parameters **localization**, **keywords**, and **page**\
+For example: **/levels/list?localization=en&page=0&search=Redo**
 
-It is recommended to have fewer than 20 entries per page.
+It is recommended to localize your content depending on client localization, and have fewer than 20 entries per page.
 
 
-Levels
+Level List
 ---
 
-Implement **/levels/list.json**
+Implement **/levels/list**
 ```javascript
 {
     "pageCount": 1,
     "list": [
         {
+            "name": "89.EX",
+            "rating": 27,
+            "engine": engineInfo, // See Engine List section
+            "useSkin": {
+                "useDefault": false,
+                "skin": skinInfo, // See Skin List section
+            },
+            "useBackground": {
+                "useDefault": false,
+                "background": backgroundInfo, // See Background List section
+            },
+            "useEffect": {
+                "useDefault": false,
+                "effect": effectInfo, // See Effect List section
+            },
+            "useParticle": {
+                "useDefault": false,
+                "particle": particleInfo, // See Particle List section
+            },
             "title": "Redo",
             "artists": "Afterglow",
-            "cover": "https://...",
-            "bgm": "https://...",
-            "difficulties": [
-                {
-                    "name": "redo",
-                    "rating": 20
-                },
-                // More difficulties
-            ]
+            "author": "BanG Dream! Girls Band Party!",
+            "cover": SRL,
+            "bgm": SRL,
+            "data": SRL
         },
-        // More levels
+        // More level infos
     ]
 }
 ```
