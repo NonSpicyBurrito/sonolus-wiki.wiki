@@ -3,25 +3,25 @@ Particle
 
 A particle provides particle effect elements to levels.
 
-It must implement: thumbnail, texture, and particle data.
+It must implement: thumbnail, texture, and data.
 
 
 Thumbnail
 ---
 
-Implement **thumbnail.png**
+Implement image resource of type **ParticleThumbnail**
 
 
 Texture
 ---
 
-Implement **texture.png**
+Implement image resource of type **ParticleTexture**
 
 
-Particle Data
+Data
 ---
 
-Implement **particle.json**
+Implement JSON resource of type **ParticleData**
 ```javascript
 {
     "width": 512,
