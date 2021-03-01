@@ -40,11 +40,11 @@ Implement JSON resource of type **LevelData**
 }
 ```
 
-#### archetype
+#### entity.archetype
 
-Index of its archetype in **archetypes**.
+Index of its archetype in **archetypes** of engine data.
 
 
-#### data
+#### entity.data
 
 Optional.
