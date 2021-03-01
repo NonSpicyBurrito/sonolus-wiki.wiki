@@ -6,6 +6,18 @@ A server provides endpoints and resources for Sonolus to function.
 Server must implement: info, level list, level info, skin list, background list, effect list, particle list, and engine list.
 
 
+Header
+---
+
+Additional HTTP response headers can be returned on all endpoints to provide global information about the server.
+
+#### Sonolus-Version
+
+Optional (recommended), supported Sonolus version.
+
+If specified, players with unsupported Sonolus versions will not be able to play on the server.
+
+
 Localization, Search, and Pagination
 ---
 
