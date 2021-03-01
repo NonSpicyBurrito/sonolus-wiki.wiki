@@ -5,6 +5,11 @@ Change Log
 ---
 
 * Complete Rewrote.
+* Improved UI/UX.
+* Added themes.
+* Added level info.
+* Added the ability to use resources from other servers.
+* Added FPS counter to debug mode.
 
 Known issues:
 - Missing cache and repository control.
