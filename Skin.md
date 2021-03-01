@@ -3,25 +3,25 @@ Skin
 
 A skin provides graphic elements to levels.
 
-It must implement: thumbnail, texture, and skin data.
+It must implement: thumbnail, texture, and data.
 
 
 Thumbnail
 ---
 
-Implement **thumbnail.png**
+Implement image resource of type **SkinThumbnail**
 
 
 Texture
 ---
 
-Implement **texture.png**
+Implement image resource of type **SkinTexture**
 
 
-Skin Data
+ata
 ---
 
-Implement **skin.json**
+Implement JSON resource of type **SkinData**
 ```javascript
 {
     "width": 512,
