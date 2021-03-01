@@ -13,8 +13,7 @@ Additional HTTP response headers can be returned on all endpoints to provide glo
 
 #### Sonolus-Version
 
-Optional (recommended), supported Sonolus version.
-
+Optional (recommended), supported Sonolus version.\
 If specified, players with unsupported Sonolus versions will not be able to play on the server.
 
 
