@@ -3,7 +3,7 @@ Server
 
 A server provides endpoints and resources for Sonolus to function.
 
-Server must implement: info, level list, level details, skin list, background list, effect list, particle list, and engine list.
+Server must implement: info, level list, level info, skin list, background list, effect list, particle list, and engine list.
 
 
 Localization, Search, and Pagination
@@ -26,22 +26,22 @@ Implement ``/levels/list``
         {
             "name": "89.EX",
             "rating": 27,
-            "engine": engineInfo, // See Engine List section
+            "engine": engine, // See Engine List section
             "useSkin": {
                 "useDefault": false,
-                "skin": skinInfo, // See Skin List section
+                "skin": skin, // See Skin List section
             },
             "useBackground": {
                 "useDefault": false,
-                "background": backgroundInfo, // See Background List section
+                "background": background, // See Background List section
             },
             "useEffect": {
                 "useDefault": false,
-                "effect": effectInfo, // See Effect List section
+                "effect": effect, // See Effect List section
             },
             "useParticle": {
                 "useDefault": false,
-                "particle": particleInfo, // See Particle List section
+                "particle": particle, // See Particle List section
             },
             "title": "Redo",
             "artists": "Afterglow",
@@ -50,7 +50,7 @@ Implement ``/levels/list``
             "bgm": SRL,
             "data": SRL
         },
-        // More level infos
+        // More levels
     ]
 }
 ```
@@ -60,16 +60,16 @@ Implement ``/levels/list``
 If true (recommended), default resource specified by the engine will be used.
 
 
-Level Details
+Level Info
 ---
 
 Implement **/levels/\<name\>**
 ```javascript
 {
-    ...levelInfo, // See Level List section
+    ...level, // See Level List section
     description: "...",
     recommended: [
-        levelInfo, // See Level List section
+        level, // See Level List section
         // More recommended levels 
     ]
 }
@@ -183,10 +183,10 @@ Implement **/skins/list**
             "thumbnail": SRL,
             "data": SRL,
             "configuration": SRL,
-            "skin": skinInfo, // See Skin List section
-            "background": backgroundInfo, // See Background List section
-            "effect": effectInfo, // See Effect List section
-            "particle": particleInfo // See Particle List section
+            "skin": skin, // See Skin List section
+            "background": background, // See Background List section
+            "effect": effect, // See Effect List section
+            "particle": particle // See Particle List section
         },
         // More engines
     ]
