@@ -3,25 +3,25 @@ Background
 
 A background provides background graphical element to levels.
 
-It must implement: thumbnail, image, and background data.
+It must implement: thumbnail, image, and data.
 
 
 Thumbnail
 ---
 
-Implement **thumbnail.png**
+Implement image resource of type **BackgroundThumbnail**
 
 
 Image
 ---
 
-Implement **image.png**
+Implement image resource of type **BackgroundImage**
 
 
 Background Data
 ---
 
-Implement **background.json**
+Implement JSON resource of type **BackgroundData**
 ```javascript
 {
     "aspectRatio": 1.33134,
