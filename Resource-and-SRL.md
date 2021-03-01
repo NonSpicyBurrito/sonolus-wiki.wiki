@@ -19,7 +19,7 @@ SRL
 
 **SRL** (Sonolus Resource Locator) is used in server endpoints in order for Sonolus to locate a resource.\
 **SRL** takes the form of:
-```js
+```javascript
 {
     "type": "LevelCover",
     "hash": "...",
