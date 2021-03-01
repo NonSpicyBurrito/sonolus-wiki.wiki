@@ -192,3 +192,7 @@ Implement **/skins/list**
     ]
 }
 ```
+
+#### skin, background, effect, and particle
+
+Recommended resources to be used with the engine.
