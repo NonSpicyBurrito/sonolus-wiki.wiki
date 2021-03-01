@@ -3,14 +3,14 @@ Server
 
 A server provides endpoints and resources for Sonolus to function.
 
-Server must implement: info, level list, level info, skin list, background list, effect list, particle list, and engine list.
+Server must implement: info, level list, level details, skin list, background list, effect list, particle list, and engine list.
 
 
 Localization, Search, and Pagination
 ---
 
-Localization, search and pagination are provided (when applicable) using query parameters **localization**, **keywords**, and **page**\
-For example: **/levels/list?localization=en&page=0&search=Redo**
+Localization, search and pagination are provided (when applicable) using query parameters ``localization``, ``keywords``, and ``page``\
+For example: ``/levels/list?localization=en&page=0&search=Redo``
 
 It is recommended to localize your content depending on client localization, and have fewer than 20 entries per page.
 
@@ -18,7 +18,7 @@ It is recommended to localize your content depending on client localization, and
 Level List
 ---
 
-Implement **/levels/list**
+Implement ``/levels/list``
 ```javascript
 {
     "pageCount": 1,
@@ -55,16 +55,21 @@ Implement **/levels/list**
 }
 ```
 
-#### name
-Root will be at **/levels/\<name\>/**
 
-#### cover
-Cover image.\
-It can be a remote address.
+Level Details
+---
 
-#### bgm
-Background music.\
-It can be a remote address.
+Implement **/levels/\<name\>**
+```javascript
+{
+    ...levelInfo, // See Level List section
+    description: "...",
+    recommended: [
+        levelInfo, // See Level List section
+        // More recommended levels 
+    ]
+}
+```
 
 
 Skins
