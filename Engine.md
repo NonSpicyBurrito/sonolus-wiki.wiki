@@ -80,30 +80,30 @@ Can be **slider** or **toggle**.\
 Corresponding UI will be displayed.
 
 
-#### def
+#### option.def
 
 Default value.
 
 
-#### min
+#### option.min
 
 Minimum value.\
 Only for **slider** type.
 
 
-#### max
+#### option.max
 
 Maximum value.\
 Only for **slider** type.
 
 
-#### step
+#### option.step
 
 Value step.\
 Only for **slider** type.
 
 
-#### display
+#### option.display
 
 Only for **slider** type.
 
