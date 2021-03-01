@@ -40,6 +40,11 @@ Implement JSON resource of type **LevelData**
 }
 ```
 
+Entities are the fundamental objects in a level.\
+An entity can execute some logic each frame, and in turn achieve tasks such as rendering graphics, playing audios, accepting player inputs, etc.
+
+Each entity is derived from an archetype.
+
 #### entity.archetype
 
 Index of its archetype in **archetypes** of engine data.
