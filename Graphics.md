@@ -36,4 +36,4 @@ Edges are curved using 3 points as control points for a quadratic bezier curve, 
 
 Higher the segment count, smoother the edge will be while also more expensive to compute and draw.\
 It is recommended to use the lowest segment count possible to improve performance.\
-Level Data block provides user's current graphics quality settings, and segment count can be adjusted according to it to further improve performance on low end devices.
+Level Data block provides user's current **Render Scale** setting, and segment count can be adjusted according to it to further improve performance on low end devices.
