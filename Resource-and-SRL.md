@@ -28,7 +28,8 @@ SRL
     "url": "..."
 }
 ```
-At least one of ``hash`` and ``url`` needs to be provided, and recommend both where possible.
+At least one of ``hash`` and ``url`` needs to be provided, and recommend both where possible.\
+If ``url`` starts with character ``/``, it will be treated as relative path to server address.
 
 
 Loading
