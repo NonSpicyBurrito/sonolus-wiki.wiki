@@ -42,13 +42,15 @@ Get Started:
 Specification:
 * Server: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Server
 * Level: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Level
-* Level Data: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Level-Data
 * Skin: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Skin
-* Effect: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Effect
 * Background: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Background
+* Effect: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Effect
 * Particle: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Particle
+* Engine: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Engine
+* Engine Data: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Engine-Data
 
 Scripting:
+* Resource and SRL: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Resource-and-SRL
 * Preparation System: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Preparation-System
 * Update Cycle: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Update-Cycle
 * Gameplay UI: https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Gameplay-UI
