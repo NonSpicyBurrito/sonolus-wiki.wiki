@@ -14,7 +14,7 @@ Implement image resource of type **LevelCover**
 
 BGM
 ---
-Implement audio resource of type **LevelCover**
+Implement audio resource of type **LevelBgm**
 
 
 Data
