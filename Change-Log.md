@@ -4,7 +4,7 @@ Change Log
 0.5.0
 ---
 
-* Complete Rewrote.
+* Complete rewrite.
 * Improved UI/UX.
 * Added themes.
 * Added level info.
