@@ -18,7 +18,7 @@ Texture
 Implement image resource of type **SkinTexture**
 
 
-ata
+Data
 ---
 
 Implement JSON resource of type **SkinData**
