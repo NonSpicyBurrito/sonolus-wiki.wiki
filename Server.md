@@ -67,7 +67,7 @@ Implement ``/levels/list``
 ```javascript
 {
     "pageCount": 1,
-    "list": [
+    "items": [
         {
             "name": "89.EX",
             "rating": 27,
@@ -128,7 +128,7 @@ Implement **/skins/list**
 ```javascript
 {
     "pageCount": 1,
-    "list": [
+    "items": [
         {
             "name": "classic",
             "title": "Classic",
@@ -174,7 +174,7 @@ Implement **/effects/list**
 ```javascript
 {
     "pageCount": 1,
-    "list": [
+    "items": [
         {
             "name": "bandori.1",
             "title": "SE Type 1",
@@ -219,7 +219,7 @@ Implement **/skins/list**
 ```javascript
 {
     "pageCount": 1,
-    "list": [
+    "items": [
         {
             "name": "bandori.classic",
             "title": "Bandori",
