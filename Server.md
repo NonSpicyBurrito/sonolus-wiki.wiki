@@ -21,7 +21,7 @@ Localization, Search, and Pagination
 ---
 
 Localization, search and pagination are provided (when applicable) using query parameters ``localization``, ``keywords``, and ``page``\
-For example: ``/levels/list?localization=en&page=0&search=Redo``
+For example: ``/levels/list?localization=en&page=0&keywords=Redo``
 
 It is recommended to localize your content depending on client localization, and have fewer than 20 entries per page.
 
