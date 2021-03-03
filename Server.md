@@ -151,7 +151,7 @@ Implement **/backgrounds/list**
 ```javascript
 {
     "pageCount": 1,
-    "list": [
+    "items": [
         {
             "name": "darkblue",
             "title": "Dark Blue",
@@ -196,7 +196,7 @@ Implement **/particles/list**
 ```javascript
 {
     "pageCount": 1,
-    "list": [
+    "items": [
         {
             "name": "classic",
             "title": "Classic",
