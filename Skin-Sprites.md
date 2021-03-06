@@ -1,7 +1,7 @@
-Sprites
+Skin Sprites
 ===
 
-Sprites are graphical elements of a skin.
+Skin sprites are graphical elements of a skin.
 
 
 Notes
@@ -14,14 +14,14 @@ Notes should be general purposed and skins should not make assumption about the 
 Resizing
 ---
 
-If not specified, sprites should be rendered with 1:1 aspect ratio.\
-If specified, sprites then can be stretched in the respective direction when rendering.
+If not specified, skin sprites should be rendered with 1:1 aspect ratio.\
+If specified, skin sprites then can be stretched in the respective direction when rendering.
 
 
-Standard Sprites
+Standard Skin Sprites
 ---
 
-The following sprites must be included in a skin:
+The following skin sprites must be included in a skin:
 
 |id|Resizing|Description|
 |---|---|---|
