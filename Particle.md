@@ -115,7 +115,9 @@ When bilinear interpolation is used, necessary measures are required to protect 
 
 #### effect.id
 
-Each ID has standardized (not yet implemented) semantic.
+Each ID has standardized semantic.\
+This allows engine scripts to know roughly what animated elements they are playing, and allows particle effects to be shared across multiple engines.\
+See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Particle-Effects
 
 
 #### effect.transform
