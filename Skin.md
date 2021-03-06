@@ -50,5 +50,5 @@ When bilinear interpolation is used, necessary measures are required to protect 
 #### sprite.id
 
 Each ID has standardized semantic.\
-This allows level scripts to know roughly what graphical elements they are rendering, and allows skins to be shared across multiple levels.\
+This allows engine scripts to know roughly what graphical elements they are rendering, and allows skins to be shared across multiple engines.\
 See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Skin-Sprites
