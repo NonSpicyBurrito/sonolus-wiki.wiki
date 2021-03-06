@@ -1,13 +1,13 @@
-Clips
+Effect Clips
 ===
 
-Clips are audio elements of an effect.
+Effect Clips are audio elements of an effect.
 
 
-Standard Clips
+Standard Effect Clips
 ---
 
-The following clips must be included in a skin:
+The following effect clips must be included in an effect:
 
 |id|Description|
 |---|---|
