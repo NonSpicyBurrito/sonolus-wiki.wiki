@@ -8,7 +8,7 @@ Notes
 ---
 
 Six color themed notes should be provided: Red (1), Green (2), Blue (3), Yellow (4), Purple (5), and Cyan (6).\
-Notes should be general purposed and skins should not make assumption about the usage of each note.
+Notes should be general purposed and skins should not make assumption about the usage of each note unless the skin is specialized for specific engines.
 
 
 Resizing
