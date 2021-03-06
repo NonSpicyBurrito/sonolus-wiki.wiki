@@ -19,5 +19,7 @@ The following particle effects must be included in a particle effect:
 |122001-122006|note linear hold effect|
 |310000|lane circular effect|
 |320000|lane linear effect|
+|410000|slot circular effect|
 |420000|slot linear effect|
+|510000|judge line circular effect|
 |520000|judge line linear effect|
