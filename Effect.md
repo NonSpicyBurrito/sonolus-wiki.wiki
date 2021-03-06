@@ -31,7 +31,7 @@ Implement JSON resource of type **EffectData**
 #### clip.id
 
 Each ID has standardized semantic.\
-This allows level scripts to know roughly what audio elements they are playing, and allows effects to be shared across multiple levels.\
+This allows engine scripts to know roughly what audio elements they are playing, and allows effects to be shared across multiple engines.\
 See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Effect-Clips
 
 
