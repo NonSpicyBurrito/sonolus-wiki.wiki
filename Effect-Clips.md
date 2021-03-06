@@ -1,7 +1,7 @@
 Effect Clips
 ===
 
-Effect Clips are audio elements of an effect.
+Effect clips are audio elements of an effect.
 
 
 Standard Effect Clips
