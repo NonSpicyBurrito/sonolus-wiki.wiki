@@ -112,8 +112,8 @@ Implement **/levels/\<name\>**
 ```javascript
 {
     ...level, // See Level List section
-    description: "...",
-    recommended: [
+    "description": "...",
+    "recommended": [
         level, // See Level List section
         // More recommended levels 
     ]
