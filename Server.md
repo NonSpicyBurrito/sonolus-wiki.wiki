@@ -26,6 +26,21 @@ For example: ``/levels/list?localization=en&page=0&keywords=Redo``
 It is recommended to localize your content depending on client localization, and have fewer than 20 entries per page.
 
 
+Item Versions
+---
+Each item type has a version number that's currently supported by Sonolus.\
+Items with incompatible version numbers cannot be used.
+
+|Type|Current Version|
+|---|---|
+|Level|1|
+|Skin|1|
+|Background|1|
+|Effect|1|
+|Particle|1|
+|Engine|1|
+
+
 Info
 ---
 
