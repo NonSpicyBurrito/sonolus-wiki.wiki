@@ -3,7 +3,7 @@ Server
 
 A server provides endpoints and resources for Sonolus to function.
 
-Server must implement: info, level list, level info, skin list, background list, effect list, particle list, and engine list.
+Server must implement: info, level list, level info, skin list, skin info, background list, background info, effect list, effect info, particle list, particle info, engine list, and engine info.
 
 
 Header
@@ -161,6 +161,22 @@ Implement **/skins/list**
 ```
 
 
+SkinInfo
+---
+
+Implement **/skins/\<name\>**
+```javascript
+{
+    "item": skin, // See Skin List section
+    "description": "...",
+    "recommended": [
+        skin, // See Skin List section
+        // More recommended skins 
+    ]
+}
+```
+
+
 Backgrounds
 ---
 
@@ -180,6 +196,22 @@ Implement **/backgrounds/list**
             "image": SRL
         },
         // More backgrounds
+    ]
+}
+```
+
+
+Background Info
+---
+
+Implement **/backgrounds/\<name\>**
+```javascript
+{
+    "item": background, // See Background List section
+    "description": "...",
+    "recommended": [
+        background, // See Background List section
+        // More recommended backgrounds
     ]
 }
 ```
@@ -208,6 +240,22 @@ Implement **/effects/list**
 ```
 
 
+Effect Info
+---
+
+Implement **/effects/\<name\>**
+```javascript
+{
+    "item": effect, // See Effect List section
+    "description": "...",
+    "recommended": [
+        effect, // See Effect List section
+        // More recommended effects
+    ]
+}
+```
+
+
 Particles
 ---
 
@@ -227,6 +275,22 @@ Implement **/particles/list**
             "texture": SRL
         },
         // More particles
+    ]
+}
+```
+
+
+Particle Info
+---
+
+Implement **/particle/\<name\>**
+```javascript
+{
+    "item": particle, // See Particle List section
+    "description": "...",
+    "recommended": [
+        particle, // See Particle List section
+        // More recommended particles
     ]
 }
 ```
@@ -262,3 +326,19 @@ Implement **/skins/list**
 #### skin, background, effect, and particle
 
 Recommended resources to be used with the engine.
+
+
+Engine Info
+---
+
+Implement **/engines/\<name\>**
+```javascript
+{
+    "item": engine, // See Engine List section
+    "description": "...",
+    "recommended": [
+        engine, // See Engine List section
+        // More recommended engines
+    ]
+}
+```
