@@ -85,23 +85,24 @@ Implement ``/levels/list``
     "items": [
         {
             "name": "89.EX",
+            "version": 1,
             "rating": 27,
             "engine": engine, // See Engine List section
             "useSkin": {
                 "useDefault": false,
-                "skin": skin, // See Skin List section
+                "item": skin, // See Skin List section
             },
             "useBackground": {
                 "useDefault": false,
-                "background": background, // See Background List section
+                "item": background, // See Background List section
             },
             "useEffect": {
                 "useDefault": false,
-                "effect": effect, // See Effect List section
+                "item": effect, // See Effect List section
             },
             "useParticle": {
                 "useDefault": false,
-                "particle": particle, // See Particle List section
+                "item": particle, // See Particle List section
             },
             "title": "Redo",
             "artists": "Afterglow",
@@ -126,7 +127,7 @@ Level Info
 Implement **/levels/\<name\>**
 ```javascript
 {
-    ...level, // See Level List section
+    "item": level, // See Level List section
     "description": "...",
     "recommended": [
         level, // See Level List section
@@ -146,6 +147,7 @@ Implement **/skins/list**
     "items": [
         {
             "name": "classic",
+            "version": 1,
             "title": "Classic",
             "subtitle": "Sonolus",
             "author": "Sonolus",
@@ -169,6 +171,7 @@ Implement **/backgrounds/list**
     "items": [
         {
             "name": "darkblue",
+            "version": 1,
             "title": "Dark Blue",
             "subtitle": "Sonolus",
             "author": "Sonolus",
@@ -192,6 +195,7 @@ Implement **/effects/list**
     "items": [
         {
             "name": "bandori.1",
+            "version": 1,
             "title": "SE Type 1",
             "subtitle": "BanG Dream! Girls Band Party!",
             "author": "Sonolus",
@@ -214,6 +218,7 @@ Implement **/particles/list**
     "items": [
         {
             "name": "classic",
+            "version": 1,
             "title": "Classic",
             "subtitle": "Sonolus",
             "author": "Sonolus",
@@ -237,6 +242,7 @@ Implement **/skins/list**
     "items": [
         {
             "name": "bandori.classic",
+            "version": 1,
             "title": "Bandori",
             "subtitle": "BanG Dream! Girls Band Party!",
             "author": "Sonolus",
