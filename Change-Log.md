@@ -1,6 +1,18 @@
 Change Log
 ===
 
+0.5.1
+---
+
+* Added collection (favorite/offline mode)
+* Added performance and judgment graph detail pages.
+* Added skin/background/SFX/particle/engine info pages.
+
+Known issues:
+- Missing cache and repository control.
+- Missing debug mode pause menu features.
+
+
 0.5.0
 ---
 
