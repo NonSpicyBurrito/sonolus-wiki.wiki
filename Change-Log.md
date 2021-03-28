@@ -1,6 +1,17 @@
 Change Log
 ===
 
+0.5.1 (1)
+---
+
+* Fixed issues with iOS build.
+* Fixed issue with configurations sometimes not saving.
+
+Known issues:
+- Missing cache and repository control.
+- Missing debug mode pause menu features.
+
+
 0.5.1
 ---
 
