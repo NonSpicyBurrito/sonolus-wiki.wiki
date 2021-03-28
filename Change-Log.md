@@ -4,7 +4,7 @@ Change Log
 0.5.1 (1)
 ---
 
-* Fixed issues with iOS build.
+* Fixed critical issues with iOS build.
 * Fixed issue with configurations sometimes not saving.
 
 Known issues:
