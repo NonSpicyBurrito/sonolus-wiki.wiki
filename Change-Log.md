@@ -1,6 +1,18 @@
 Change Log
 ===
 
+0.5.2
+---
+
+* Added deleting/ordering items in collections.
+* Added confirmation to various actions.
+* Added manage repository and cache.
+* Fixed critical issues with iOS build.
+* Fixed missing debug menu features.
+* Improved FPS counter accuracy.
+
+
+
 0.5.1 (1)
 ---
 
