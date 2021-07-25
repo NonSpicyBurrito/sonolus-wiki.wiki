@@ -133,13 +133,13 @@ At level start, gameplay UI elements will be configured based on Level UI block 
 |Index|Initial Value|Description|
 |---|---|---|
 |0-10|0|layout information of menu UI|
-|11-21|0|layout information of judgment UI|
-|22-32|0|layout information of combo value UI|
-|33-43|0|layout information of combo text UI|
-|44-54|0|layout information of score bar UI|
-|55-65|0|layout information of score value UI|
-|66-76|0|layout information of life bar UI|
-|77-87|0|layout information of life value UI|
+|10-19|0|layout information of judgment UI|
+|20-29|0|layout information of combo value UI|
+|30-39|0|layout information of combo text UI|
+|40-49|0|layout information of score bar UI|
+|50-59|0|layout information of score value UI|
+|60-69|0|layout information of life bar UI|
+|70-79|0|layout information of life value UI|
 
 For each UI:
 
@@ -154,8 +154,7 @@ For each UI:
 |UI index + 6|0|rotation|
 |UI index + 7|0|alpha|
 |UI index + 8|0|horizontal align: -1 = left, 0 = center, 1 = right|
-|UI index + 9|0|vertical align: -1 = bottom, 0 = middle, 1 = top|
-|UI index + 10|0|background|
+|UI index + 9|0|background|
 
 
 Level Bucket
@@ -311,7 +310,7 @@ Value of index 1 and 2 will be processed by Charting system and included in fina
 |Index|Initial Value|Description|
 |---|---|---|
 |0|0|judgment of the entity: 0 = Miss, 1 = Perfect, 2 = Great, 3 = Good|
-|1|0|assigned bucket of the entity: 0 = none, 1 = first bucket, etc|
+|1|-1|assigned bucket of the entity: -1 = none, 0 = first bucket, etc|
 |2|0|bucket value of the entity|
 
 
