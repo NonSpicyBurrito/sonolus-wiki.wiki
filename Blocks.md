@@ -41,28 +41,28 @@ Access
 Blocks have different read and write access during callbacks.
 
 Access table (R = Read Access, W = Write Access):
-|Block|preprocess|spawnOrder|shouldSpawn|initialize|updateSequential|touch|updateParallel|
-|---|---|---|---|---|---|---|---|
-|Level Memory|RW|RW|R|R|RW|RW|R|
-|Level Data|RW|RW|R|R|R|R|R|
-|Level Option|RW|RW|R|R|R|R|R|
-|Level Transform|RW|RW|R|R|RW|RW|R|
-|Level Background|RW|RW|R|R|RW|RW|R|
-|Level UI|RW|RW|R|R|R|R|R|
-|Level Bucket|RW|RW|R|R|R|R|R|
-|Level Score|RW|RW|R|R|R|R|R|
-|Level Life|RW|RW|R|R|R|R|R|
-|Entity Info Array|R|R|R|R|R|R|R|
-|Entity Data Array|RW|RW|R|R|R|R|R|
-|Entity Shared Memory Array|RW|RW|R|R|RW|RW|R|
-|Entity Info|R|R|R|R|R|R|R|
-|Entity Memory||||RW|RW|RW|RW|
-|Entity Data|RW|RW|R|R|R|R|R|
-|Entity Input||||RW|RW|RW|RW|
-|Entity Shared Memory|RW|RW|R|R|RW|RW|R|
-|Archetype Life|RW|RW|R|R|R|R|R|
-|Temporary Memory||||||RW||
-|Temporary Data||||||R||
+|Block|preprocess|spawnOrder|shouldSpawn|initialize|updateSequential|touch|updateParallel|terminate|
+|---|---|---|---|---|---|---|---|---|
+|Level Memory|RW|RW|R|R|RW|RW|R|R|
+|Level Data|RW|RW|R|R|R|R|R|R|
+|Level Option|RW|RW|R|R|R|R|R|R|
+|Level Transform|RW|RW|R|R|RW|RW|R|R|
+|Level Background|RW|RW|R|R|RW|RW|R|R|
+|Level UI|RW|RW|R|R|R|R|R|R|
+|Level Bucket|RW|RW|R|R|R|R|R|R|
+|Level Score|RW|RW|R|R|R|R|R|R|
+|Level Life|RW|RW|R|R|R|R|R|R|
+|Entity Info Array|R|R|R|R|R|R|R|R|
+|Entity Data Array|RW|RW|R|R|R|R|R|R|
+|Entity Shared Memory Array|RW|RW|R|R|RW|RW|R|R|
+|Entity Info|R|R|R|R|R|R|R|R|
+|Entity Memory|RW|RW|RW|RW|RW|RW|RW|RW|
+|Entity Data|RW|RW|R|R|R|R|R|R|
+|Entity Input|RW|RW|RW|RW|RW|RW|RW|RW|
+|Entity Shared Memory|RW|RW|R|R|RW|RW|R|R|
+|Archetype Life|RW|RW|R|R|R|R|R|R|
+|Temporary Memory||||||RW|||
+|Temporary Data||||||R|||
 
 In preparation system:
 * Level Transform and Level Background are not yet set up.
