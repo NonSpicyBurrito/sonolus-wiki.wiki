@@ -92,6 +92,7 @@ Level Data block contains level wide information that are updated by Sonolus eac
 |3|?|audio offset|
 |4|?|input offset|
 |5|?|render scale|
+|6|?|anti-aliasing|
 
 
 Level Option
