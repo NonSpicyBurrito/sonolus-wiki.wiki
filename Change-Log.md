@@ -1,15 +1,34 @@
 Change Log
 ===
 
+0.5.3
+---
+
+* Increased engine version number.
+* Added update collection item.
+* Added infinite paginate support.
+* Added anti-aliasing value to Level Data block.
+* Added **terminate** callback.
+* Added **HasSkinSprite**, **HasEffectClip**, and **HasParticleEffect**.
+* Added offsets section in level configuration.
+* Added engine configuration.
+* Improved level configuration.
+* Changed memory blocks to memorize initial values after **preprocess** callback.
+* Changed **Switch**, **SwithWithDefault**, **SwitchInteger**, and **SwitchIntegerWithDefault** to return executed branch.
+* Changed bucket index in Level Input block to start at 0th, with initial value -1.
+* Removed vertical align in Level UI block.
+* Fixed saving collection items to another collection.
+* Fixed **PlayScheduled** may desync due to large offsets.
+
 0.5.2
 ---
 
 * Added deleting/ordering items in collections.
 * Added confirmation to various actions.
 * Added manage repository and cache.
+* Improved FPS counter accuracy.
 * Fixed critical issues with iOS build.
 * Fixed missing debug menu features.
-* Improved FPS counter accuracy.
 
 
 
