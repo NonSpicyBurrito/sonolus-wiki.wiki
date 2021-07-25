@@ -98,6 +98,14 @@ Implemented as **scripts** key:
 {
     "scripts": [
         {
+            "preprocess": {
+                "index": 0,
+                "order": 0
+            },
+            "spawnOrder": {
+                "index": 0,
+                "order": 0
+            },
             "shouldSpawn": {
                 "index": 0,
                 "order": 0
@@ -116,6 +124,10 @@ Implemented as **scripts** key:
             },
             "updateParallel": {
                 "index": 4,
+                "order": 0
+            },
+            "terminate": {
+                "index": 0,
                 "order": 0
             }
         },
