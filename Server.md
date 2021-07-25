@@ -26,6 +26,12 @@ For example: ``/levels/list?localization=en&page=0&keywords=Redo``
 It is recommended to localize your content depending on client localization, and have fewer than 20 entries per page.
 
 
+Infinite Pagination
+---
+
+When a value of `-1` is returned for `pageCount`, it is treated as infinite pagination and client will change behavior accordingly. 
+
+
 Item Versions
 ---
 Each item type has a version number that's currently supported by Sonolus.\
