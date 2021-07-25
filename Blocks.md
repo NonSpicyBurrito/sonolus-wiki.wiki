@@ -64,10 +64,6 @@ Access table (R = Read Access, W = Write Access):
 |Temporary Memory||||||RW|||
 |Temporary Data||||||R|||
 
-In preparation system:
-* Level Transform and Level Background are not yet set up.
-* Level Memory, Level Transform, Level Background, and Entity Shared Memory Array while all have RW access, the content will be reset on each level start.
-
 
 Level Memory
 ---
