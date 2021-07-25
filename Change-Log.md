@@ -6,7 +6,7 @@ Change Log
 
 * Increased engine version number.
 * Added update collection item.
-* Added infinite paginate support.
+* Added infinite pagination support.
 * Added anti-aliasing value to Level Data block.
 * Added **terminate** callback.
 * Added **HasSkinSprite**, **HasEffectClip**, and **HasParticleEffect**.
