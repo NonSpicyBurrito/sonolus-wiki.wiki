@@ -779,6 +779,36 @@ DestroyParticleEffect
 |id|spawned particle effect identifier|
 
 
+HasSkinSprite
+---
+
+|Argument|Description|
+|---|---|
+|id|sprite identifier|
+
+Return 1 if sprite is available, 0 if not.
+
+
+HasEffectClip
+---
+
+|Argument|Description|
+|---|---|
+|id|clip identifier|
+
+Return 1 if clip is available, 0 if not.
+
+
+HasParticleEffect
+---
+
+|Argument|Description|
+|---|---|
+|id|effect identifier|
+
+Return 1 if effect is available, 0 if not.
+
+
 Judge
 ---
 
