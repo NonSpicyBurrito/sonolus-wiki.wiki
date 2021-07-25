@@ -306,7 +306,7 @@ Implement **/skins/list**
     "items": [
         {
             "name": "bandori.classic",
-            "version": 1,
+            "version": 2,
             "title": "Bandori",
             "subtitle": "BanG Dream! Girls Band Party!",
             "author": "Sonolus",
