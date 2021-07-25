@@ -47,6 +47,8 @@ Switch
 |expr_1|expression if cond equals to case_1|
 |...|more cases|
 
+Return value of executed branch, 0 if default.
+
 
 SwitchWithDefault
 ---
@@ -59,6 +61,8 @@ SwitchWithDefault
 |...|more cases|
 |expr_def|expression for default case|
 
+Return value of executed branch.
+
 
 SwitchInteger
 ---
@@ -68,6 +72,8 @@ SwitchInteger
 |cond|condition|
 |expr_1|expression if cond equals to 1|
 |...|more cases|
+
+Return value of executed branch, 0 if default.
 
 
 SwitchIntegerWithDefault
@@ -79,6 +85,8 @@ SwitchIntegerWithDefault
 |expr_1|expression if cond equals to 1|
 |...|more cases|
 |expr_def|expression for default case|
+
+Return value of executed branch.
 
 
 While
