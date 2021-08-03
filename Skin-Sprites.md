@@ -7,7 +7,7 @@ Skin sprites are graphical elements of a skin.
 Notes
 ---
 
-Six color themed notes should be provided: Red (1), Green (2), Blue (3), Yellow (4), Purple (5), and Cyan (6).\
+Seven color themed notes should be provided: Neutral (0), Red (1), Green (2), Blue (3), Yellow (4), Purple (5), and Cyan (6).\
 Notes should be general purposed and skins should not make assumption about the usage of each note unless the skin is specialized for specific engines.
 
 
@@ -25,13 +25,15 @@ The following skin sprites must be included in a skin:
 
 |id|Resizing|Description|
 |---|---|---|
-|1001-1006||note head|
-|2001-2006||note tick|
-|3001-3006||note tail|
-|11001-11006|vertical|note connection|
-|12001-12006|horizontal|simultaneous connection|
-|21001-21006||directional marker|
-|22001-22006||simultaneous marker|
+|1000-1006||note head|
+|2000-2006||note tick|
+|3000-3006||note tail|
+|11000-11006|vertical|note connection|
+|11100-11106|vertical|note connection seamless|
+|12000-12006|horizontal|simultaneous connection|
+|12100-12106|horizontal|simultaneous connection seamless|
+|21000-21006||directional marker|
+|22000-22006||simultaneous marker|
 |40000|both|stage middle|
 |40001|vertical|stage left border|
 |40002|vertical|stage right border|
@@ -42,6 +44,9 @@ The following skin sprites must be included in a skin:
 |40009||stage bottom-left corner|
 |40010||stage bottom-right corner|
 |40100|vertical|lane|
+|40110|vertical|lane seamless|
+|40200|vertical|lane alternative|
+|40210|vertical|lane alternative seamless|
 |41000|horizontal|judgment line|
 |41001||note slot|
 |42000|both|stage cover|
