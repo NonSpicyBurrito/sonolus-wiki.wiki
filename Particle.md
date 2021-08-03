@@ -122,7 +122,7 @@ See https://github.com/NonSpicyBurrito/sonolus-wiki/wiki/Particle-Effects
 
 #### effect.transform
 
-Transforming input coordinates using **transformation expressions**
+Transforming input coordinates using **transformation expressions**.
 
 
 #### effect.group
