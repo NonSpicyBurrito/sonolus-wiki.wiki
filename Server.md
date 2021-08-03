@@ -40,7 +40,7 @@ Items with incompatible version numbers cannot be used.
 |Type|Current Version|
 |---|---|
 |Level|1|
-|Skin|1|
+|Skin|2|
 |Background|1|
 |Effect|1|
 |Particle|1|
@@ -127,7 +127,7 @@ Implement ``/levels/list``
 If true (recommended), default resource specified by the engine will be used.
 
 
-Level Info
+Level Details
 ---
 
 Implement **/levels/\<name\>**
@@ -153,7 +153,7 @@ Implement **/skins/list**
     "items": [
         {
             "name": "classic",
-            "version": 1,
+            "version": 2,
             "title": "Classic",
             "subtitle": "Sonolus",
             "author": "Sonolus",
@@ -167,7 +167,7 @@ Implement **/skins/list**
 ```
 
 
-SkinInfo
+Skin Details
 ---
 
 Implement **/skins/\<name\>**
@@ -183,7 +183,7 @@ Implement **/skins/\<name\>**
 ```
 
 
-Backgrounds
+Background List
 ---
 
 Implement **/backgrounds/list**
@@ -207,7 +207,7 @@ Implement **/backgrounds/list**
 ```
 
 
-Background Info
+Background Details
 ---
 
 Implement **/backgrounds/\<name\>**
@@ -223,7 +223,7 @@ Implement **/backgrounds/\<name\>**
 ```
 
 
-Effects
+Effect List
 ---
 
 Implement **/effects/list**
@@ -246,7 +246,7 @@ Implement **/effects/list**
 ```
 
 
-Effect Info
+Effect Details
 ---
 
 Implement **/effects/\<name\>**
@@ -262,7 +262,7 @@ Implement **/effects/\<name\>**
 ```
 
 
-Particles
+Particle List
 ---
 
 Implement **/particles/list**
@@ -286,7 +286,7 @@ Implement **/particles/list**
 ```
 
 
-Particle Info
+Particle Details
 ---
 
 Implement **/particle/\<name\>**
@@ -302,7 +302,7 @@ Implement **/particle/\<name\>**
 ```
 
 
-Engines
+Engine List
 ---
 
 Implement **/skins/list**
@@ -334,7 +334,7 @@ Implement **/skins/list**
 Recommended resources to be used with the engine.
 
 
-Engine Info
+Engine Details
 ---
 
 Implement **/engines/\<name\>**
