@@ -1,6 +1,19 @@
 Change Log
 ===
 
+0.5.4
+---
+
+* Added app update check.
+* Added transform capability to skin.
+* Improved loading progress bar.
+* Fixed level and server audio offset causing *PlayScheduled* to desync.
+* Fixed level and server audio offset not taking into account level speed.
+
+Known issues:
+* Missing skin preview.
+
+
 0.5.3
 ---
 
@@ -20,6 +33,7 @@ Change Log
 * Fixed saving collection items to another collection.
 * Fixed **PlayScheduled** may desync due to large offsets.
 
+
 0.5.2
 ---
 
@@ -29,7 +43,6 @@ Change Log
 * Improved FPS counter accuracy.
 * Fixed critical issues with iOS build.
 * Fixed missing debug menu features.
-
 
 
 0.5.1 (1)
