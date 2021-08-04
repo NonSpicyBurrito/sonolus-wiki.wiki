@@ -7,7 +7,7 @@ Change Log
 * Added app update check.
 * Added transform capability to skin.
 * Improved loading progress bar.
-* Fixed level and server audio offset causing *PlayScheduled* to desync.
+* Fixed level and server audio offset causing **PlayScheduled** to desync.
 * Fixed level and server audio offset not taking into account level speed.
 
 Known issues:
