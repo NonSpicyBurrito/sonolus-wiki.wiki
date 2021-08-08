@@ -41,7 +41,7 @@ Items with incompatible version numbers cannot be used.
 |---|---|
 |Level|1|
 |Skin|2|
-|Background|1|
+|Background|2|
 |Effect|1|
 |Particle|1|
 |Engine|2|
@@ -193,13 +193,14 @@ Implement **/backgrounds/list**
     "items": [
         {
             "name": "darkblue",
-            "version": 1,
+            "version": 2,
             "title": "Dark Blue",
             "subtitle": "Sonolus",
             "author": "Sonolus",
             "thumbnail": SRL,
             "data": SRL,
-            "image": SRL
+            "image": SRL,
+            "configuration": SRL
         },
         // More backgrounds
     ]
