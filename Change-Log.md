@@ -1,6 +1,13 @@
 Change Log
 ===
 
+0.5.5
+---
+
+* Added background configuration: blur and mask.
+* Added pressing back button on Android triggers in-app backing.
+
+
 0.5.4
 ---
 
@@ -9,9 +16,6 @@ Change Log
 * Improved loading progress bar.
 * Fixed level and server audio offset causing **PlayScheduled** to desync.
 * Fixed level and server audio offset not taking into account level speed.
-
-Known issues:
-* Missing skin preview.
 
 
 0.5.3
