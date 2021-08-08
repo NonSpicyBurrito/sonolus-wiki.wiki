@@ -18,6 +18,18 @@ Image
 Implement image resource of type **BackgroundImage**
 
 
+Configuration
+---
+
+Implement JSON resource of type **BackgroundConfiguration**
+```javascript
+{
+    "blur": 0,
+    "mask": "#0000"
+}
+```
+
+
 Data
 ---
 
