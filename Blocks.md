@@ -136,10 +136,10 @@ At level start, gameplay UI elements will be configured based on Level UI block 
 |10-19|0|layout information of judgment UI|
 |20-29|0|layout information of combo value UI|
 |30-39|0|layout information of combo text UI|
-|40-49|0|layout information of score bar UI|
-|50-59|0|layout information of score value UI|
-|60-69|0|layout information of life bar UI|
-|70-79|0|layout information of life value UI|
+|40-49|0|layout information of primary metric bar UI|
+|50-59|0|layout information of primary metric value UI|
+|60-69|0|layout information of secondary metric bar UI|
+|70-79|0|layout information of secondary metric value UI|
 
 For each UI:
 
