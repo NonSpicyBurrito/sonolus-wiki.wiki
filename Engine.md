@@ -45,7 +45,12 @@ Implement JSON resource of type **EngineConfiguration**
             "def": 1
         },
         // More options
-    ]
+    ],
+    "ui": {
+        "scope": "Bandori",
+        "primaryMetric": "arcade",
+        "secondaryMetric": "life"
+    }
 }
 ```
 
@@ -109,3 +114,23 @@ Only for **slider** type.
 
 Can be **number** or **percentage**.\
 Only for **slider** type.
+
+
+#### ui.scope
+
+UI values are automatically saved and shared between all engines.\
+When a saved value matching the scope exists, it will be recalled.
+
+Without specifying a scope, UI values will be saved only for this engine.
+
+
+#### ui.primaryMetric
+
+Can be **arcade**, **accuracy**, **life**, **perfectRate**, or **errorHeatmap**.\
+Corresponding metric will be displayed.
+
+
+#### ui.secondaryMetric
+
+Can be **arcade**, **accuracy**, **life**, **perfectRate**, or **errorHeatmap**.\
+Corresponding metric will be displayed.
