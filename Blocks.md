@@ -28,7 +28,7 @@ Each block has fixed size.
 |20|3|Entity Info|
 |21|64|Entity Memory|
 |22|32|Entity Data|
-|23|3|Entity Input|
+|23|4|Entity Input|
 |24|32|Entity Shared Memory|
 |30|4 * length of **level.archetype**|Archetype Life|
 |100|?|Temporary Memory|
@@ -310,8 +310,9 @@ Value of index 1 and 2 will be processed by Charting system and included in fina
 |Index|Initial Value|Description|
 |---|---|---|
 |0|0|judgment of the entity: 0 = Miss, 1 = Perfect, 2 = Great, 3 = Good|
-|1|-1|assigned bucket of the entity: -1 = none, 0 = first bucket, etc|
-|2|0|bucket value of the entity|
+|1|0|accuracy of the entity|
+|2|-1|assigned bucket of the entity: -1 = none, 0 = first bucket, etc|
+|3|0|bucket value of the entity|
 
 
 Entity Shared Memory
