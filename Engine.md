@@ -185,3 +185,13 @@ Corresponding metric will be displayed.
 
 Can be **arcade**, **accuracy**, **life**, **perfectRate**, or **errorHeatmap**.\
 Corresponding metric will be displayed.
+
+
+#### ui.judgmentErrorStyle
+
+Can be **none**, **plus**, **minus**, or **arrow**/**triangle** variations of four directions (for example **arrowDown**).
+
+
+#### ui.judgmentErrorPlacement
+
+Can be **both**, **left**, or **right**.
