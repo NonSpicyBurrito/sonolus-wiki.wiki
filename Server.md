@@ -234,7 +234,7 @@ Implement **/effects/list**
     "items": [
         {
             "name": "bandori.1",
-            "version": 1,
+            "version": 2,
             "title": "SE Type 1",
             "subtitle": "BanG Dream! Girls Band Party!",
             "author": "Sonolus",
@@ -313,7 +313,7 @@ Implement **/skins/list**
     "items": [
         {
             "name": "bandori.classic",
-            "version": 2,
+            "version": 4,
             "title": "Bandori",
             "subtitle": "BanG Dream! Girls Band Party!",
             "author": "Sonolus",
