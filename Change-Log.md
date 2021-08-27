@@ -1,6 +1,19 @@
 Change Log
 ===
 
+0.5.7
+---
+
+* Added configurable UI visibility.
+* Added configurable UI animation for combo and judgment.
+* Added judgment error.
+* Added configurable judgment colors.
+* Added configurable judgment error colors.
+* Added bold combo number and show zero combo.
+* Fixed alpha not working for combo and judgment.
+* Fixed incorrect Miss values on accuracy graph.
+
+
 0.5.6
 ---
 
