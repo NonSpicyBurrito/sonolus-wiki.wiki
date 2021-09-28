@@ -1,6 +1,13 @@
 Change Log
 ===
 
+0.5.8
+---
+
+* Added importing collection with file.
+* Added configurable combo color for All Perfect/Full Combo/Pass/Fail.
+
+
 0.5.7
 ---
 
