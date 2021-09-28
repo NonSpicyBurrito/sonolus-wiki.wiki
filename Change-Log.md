@@ -4,7 +4,7 @@ Change Log
 0.5.8
 ---
 
-* Added importing collection with file.
+* Added importing collection with files.
 * Added configurable combo color for All Perfect/Full Combo/Pass/Fail.
 
 
