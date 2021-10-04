@@ -290,7 +290,7 @@ Implement **/particles/list**
 Particle Details
 ---
 
-Implement **/particle/\<name\>**
+Implement **/particles/\<name\>**
 ```javascript
 {
     "item": particle, // See Particle List section
@@ -306,7 +306,7 @@ Implement **/particle/\<name\>**
 Engine List
 ---
 
-Implement **/skins/list**
+Implement **/engines/list**
 ```javascript
 {
     "pageCount": 1,
